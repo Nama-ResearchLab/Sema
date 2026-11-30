@@ -6,7 +6,7 @@
 
 *Pure data-driven morphological synthesis, 18-class non-verbal concord, pure-Rust decomposition, deterministic clause composition, and zero-leak clinical fact shielding.*
 
-[![license](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
+[![license](https://img.shields.io/badge/code-Apache--2.0-blue.svg)](LICENSE)
 [![data license](https://img.shields.io/badge/data-CC%20BY--SA%204.0-orange.svg)](DATA-LICENSE)
 [![language](https://img.shields.io/badge/rust-2024%20edition-DEA584.svg)](https://rustup.rs)
 [![version](https://img.shields.io/badge/version-v0.2.5-0D9488.svg)](Cargo.toml)
@@ -15,7 +15,7 @@
 [![fact guardian](https://img.shields.io/badge/adversarial%20leaks-0%2F24%20(0%25)-059669.svg)](tests/adversarial.rs)
 [![gui](https://img.shields.io/badge/studio-local%20gui%20%2B%20mcp-7C3AED.svg)](src/bin/sema_gui.rs)
 
-[Web Studio and Downloads](https://nama-researchlab.github.io/Sema/) | [Documentation](https://nama-ResearchLab.github.io/Sema/) | [Mini Course](learn/)
+[Web Studio and Downloads](https://nama-researchlab.github.io/Sema/) | [Documentation](https://nama-researchlab.github.io/Sema/) | [Mini Course](learn/)
 
 </div>
 
@@ -189,6 +189,6 @@ Sema/
 
 ## Attribution and Licenses
 
-- **Code**: Massachusetts Institute of Technology (MIT) license (see [LICENSE](LICENSE)).
+- **Code**: Apache License 2.0 (`Apache-2.0`) — free to use, modify, and distribute with attribution and a note of any changes made (see [LICENSE](LICENSE) and [NOTICE](NOTICE)).
 - **Lexicon Data**: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) (see [DATA-LICENSE](DATA-LICENSE) and [DATA-SOURCES](DATA-SOURCES)). Distilled from Wiktionary via Kaikki.
 - Developed by **Nama Research Lab**.
