@@ -2747,6 +2747,66 @@
       color: var(--text-muted);
     }
 
+    /* Mobile onboarding sheet */
+    @media (max-width: 640px) {
+      .onboard-backdrop {
+        padding: 12px;
+        align-items: flex-start;
+        justify-content: center;
+        padding-top: env(safe-area-inset-top, 0);
+      }
+      .onboard-backdrop.open {
+        align-items: flex-start;
+      }
+      .onboard-modal {
+        width: 100%;
+        max-width: none;
+        max-height: 90vh;
+        overflow-y: auto;
+        padding: 20px;
+        border-radius: 20px;
+        box-sizing: border-box;
+        -webkit-overflow-scrolling: touch;
+      }
+      .onboard-progress {
+        gap: 6px;
+        margin-bottom: 14px;
+      }
+      .onboard-step-bar {
+        height: 4px;
+      }
+      #onboard-step-label {
+        font-size: 12px;
+      }
+      .onboard-modal h2,
+      #onboard-q-title {
+        font-size: 20px !important;
+        line-height: 1.25;
+      }
+      #onboard-q-sub {
+        font-size: 13px !important;
+      }
+      .onboard-options {
+        gap: 10px;
+        margin: 16px 0 18px;
+      }
+      .onboard-opt-btn {
+        min-height: 56px;
+        padding: 16px 16px;
+        border-radius: 14px;
+        gap: 10px;
+      }
+      .onboard-opt-title {
+        font-size: 15px;
+      }
+      .onboard-opt-sub {
+        font-size: 13px;
+      }
+      .onboard-opt-btn span {
+        font-size: 16px;
+      }
+    }
+
     /* Live Conductive Flowpipe + Before/After Clinical Proof */
     .flowpipe-showcase {
       background: transparent;
