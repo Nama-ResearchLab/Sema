@@ -22,7 +22,6 @@ use sema::linearizer;
 use sema::morph::Decomposer;
 use sema::synth::{Engine as SynthEngine, Intent as SynthIntent};
 use serde_json::json;
-use std::path::Path;
 use std::process::Command;
 
 fn print_help() {
@@ -119,45 +118,41 @@ fn has(args: &[String], name: &str) -> bool {
     args.iter().any(|a| a == name)
 }
 
+fn find_gui_binary() -> std::path::PathBuf {
+    let gui_name = format!("sema-gui{}", std::env::consts::EXE_SUFFIX);
+    if let Ok(exe) = std::env::current_exe() {
+        if let Some(parent) = exe.parent() {
+            let adj = parent.join(&gui_name);
+            if adj.is_file() {
+                return adj;
+            }
+        }
+    }
+    std::path::PathBuf::from(gui_name)
+}
+
 fn run_gui(args: &[String]) {
-    // Attempt to invoke sema-gui binary or cargo run
-    let mut child = Command::new("sema-gui");
-    child.args(args);
-    match child.status() {
+    let bin = find_gui_binary();
+    match Command::new(&bin).args(args).status() {
         Ok(status) => {
             if !status.success() {
                 std::process::exit(status.code().unwrap_or(1));
             }
         }
         Err(_) => {
-            // Fallback: try adjacent binary or print instructions
-            let exe = std::env::current_exe().unwrap_or_default();
-            let parent = exe.parent().unwrap_or(std::path::Path::new(""));
-            let adj = parent.join("sema-gui");
-            if adj.exists() {
-                let _ = Command::new(adj).args(args).status();
-            } else {
-                eprintln!("sema-gui binary not found in PATH. Please run 'cargo install --path .' or install sema-gui.");
-                std::process::exit(1);
-            }
+            eprintln!("sema-gui binary not found next to sema or in PATH. Please install the Sema release pack or run 'cargo install --path .'.");
+            std::process::exit(1);
         }
     }
 }
 
 fn run_mcp() {
-    let mut child = Command::new("sema-gui");
-    child.arg("--mcp");
-    match child.status() {
+    let bin = find_gui_binary();
+    match Command::new(&bin).arg("--mcp").status() {
         Ok(s) => std::process::exit(s.code().unwrap_or(0)),
         Err(_) => {
-            let exe = std::env::current_exe().unwrap_or_default();
-            let parent = exe.parent().unwrap_or(std::path::Path::new(""));
-            let adj = parent.join("sema-gui");
-            if adj.exists() {
-                let _ = Command::new(adj).arg("--mcp").status();
-            } else {
-                eprintln!("sema-gui binary not found. Running standalone fallback...");
-            }
+            eprintln!("sema-gui binary not found next to sema or in PATH.");
+            std::process::exit(1);
         }
     }
 }
@@ -324,11 +319,18 @@ fn run_compose(args: &[String]) {
     }
 }
 
+fn resolve_lexicon_path(args: &[String]) -> std::path::PathBuf {
+    match flag(args, "--data") {
+        Some(p) => std::path::PathBuf::from(p),
+        None => Lexicon::resolve_data_file("data/swahili.distilled.jsonl"),
+    }
+}
+
 fn load_v25_decomposer() -> Decomposer {
     let mut dec = Decomposer::swahili();
-    let p = Path::new("data/swahili.distilled.jsonl");
+    let p = Lexicon::resolve_data_file("data/swahili.distilled.jsonl");
     if p.is_file() {
-        let _ = dec.load_distilled_lexicon(p);
+        let _ = dec.load_distilled_lexicon(&p);
     }
     dec
 }
@@ -397,7 +399,7 @@ fn run_anchor(args: &[String]) {
         .or_else(|| args.iter().find(|a| !a.starts_with('-')).cloned())
         .unwrap_or_else(|| "umefikia".to_string());
 
-    let data = flag(args, "--data").unwrap_or_else(|| "data/swahili.distilled.jsonl".to_string());
+    let data = resolve_lexicon_path(args);
     match Lexicon::load(&data) {
         Ok(lex) => {
             if let Some(sk) = lex.skeleton_for(&word) {
@@ -424,7 +426,7 @@ fn run_anchor(args: &[String]) {
             }
         }
         Err(e) => {
-            eprintln!("Could not load lexicon '{}': {e}", data);
+            eprintln!("Could not load lexicon '{}': {e}", data.display());
         }
     }
 }
@@ -446,14 +448,14 @@ fn run_terms(args: &[String]) {
 }
 
 fn run_health(args: &[String]) {
-    let data = flag(args, "--data").unwrap_or_else(|| "data/swahili.distilled.jsonl".to_string());
+    let data = resolve_lexicon_path(args);
     println!("Checking Sema health...");
     let m = sema::Morphology::swahili();
     println!("  [OK] Engine:     Sema v{} (zero rules in code)", sema::VERSION);
     println!("  [OK] Morphology: {} tenses, {} relatives, {} derivation rules", m.tenses.len(), m.relatives.len(), m.derivation_variants.len());
     match Lexicon::load(&data) {
         Ok(lex) => {
-            println!("  [OK] Lexicon:    {} lemmas loaded from '{}'", lex.len(), data);
+            println!("  [OK] Lexicon:    {} lemmas loaded from '{}'", lex.len(), data.display());
         }
         Err(e) => {
             println!("  [!]  Lexicon warning: {e}");

@@ -44,36 +44,35 @@ fn main() {
         return;
     }
 
-    let port: u16 = args
+    let explicit_port = args
         .windows(2)
         .find(|w| w[0] == "--port")
-        .and_then(|w| w[1].parse().ok())
-        .unwrap_or(4242);
+        .and_then(|w| w[1].parse::<u16>().ok());
 
     let no_open = args.iter().any(|a| a == "--no-open");
 
-    // Load lexicon
+    // Resolve lexicon path across cwd, portable exe dir, macOS .app Resources, and OS user data dirs
     let data_path = args
         .windows(2)
         .find(|w| w[0] == "--data")
-        .map(|w| w[1].as_str())
-        .unwrap_or("data/swahili.distilled.jsonl");
+        .map(|w| std::path::PathBuf::from(&w[1]))
+        .unwrap_or_else(|| Lexicon::resolve_data_file("data/swahili.distilled.jsonl"));
 
     println!("========================================================================");
     println!("  Sema Studio (v{}) - Offline Swahili Language Studio", sema::VERSION);
     println!("  v2.5 Deterministic Engine: Verbs, Relatives, Concord, Composer, Guardian");
     println!("========================================================================");
-    print!("  [•] Loading distilled lexicon ({})... ", data_path);
+    print!("  [*] Loading distilled lexicon ({})... ", data_path.display());
     std::io::stdout().flush().unwrap();
 
     let t0 = Instant::now();
-    let lexicon = match Lexicon::load(data_path) {
+    let lexicon = match Lexicon::load(&data_path) {
         Ok(l) => {
             println!("done in {:.2?}", t0.elapsed());
             l
         }
         Err(e) => {
-            println!("warning: could not load {}: {}. Starting with empty lexicon.", data_path, e);
+            println!("warning: could not load {}: {}. Starting with empty lexicon.", data_path.display(), e);
             Lexicon::default()
         }
     };
@@ -83,9 +82,8 @@ fn main() {
         include_str!("../../data/terms.core.tsv"),
     ]);
     let mut decomposer = Decomposer::swahili();
-    let dp = std::path::Path::new(data_path);
-    if dp.is_file() {
-        let _ = decomposer.load_distilled_lexicon(dp);
+    if data_path.is_file() {
+        let _ = decomposer.load_distilled_lexicon(&data_path);
     }
 
     let state = Arc::new(StudioState {
@@ -98,19 +96,37 @@ fn main() {
         guardian,
     });
 
-    let addr = format!("127.0.0.1:{}", port);
-    let listener = match TcpListener::bind(&addr) {
-        Ok(l) => l,
-        Err(e) => {
-            eprintln!("Failed to bind to {}: {}", addr, e);
-            std::process::exit(1);
+    let (listener, port) = if let Some(p) = explicit_port {
+        let addr = format!("127.0.0.1:{}", p);
+        match TcpListener::bind(&addr) {
+            Ok(l) => (l, p),
+            Err(e) => {
+                eprintln!("Failed to bind to {}: {}", addr, e);
+                std::process::exit(1);
+            }
+        }
+    } else {
+        let mut bound = None;
+        for candidate in 4242u16..=4252u16 {
+            let addr = format!("127.0.0.1:{}", candidate);
+            if let Ok(l) = TcpListener::bind(&addr) {
+                bound = Some((l, candidate));
+                break;
+            }
+        }
+        match bound {
+            Some(b) => b,
+            None => {
+                eprintln!("Failed to bind to 127.0.0.1:4242..4252. Pass --port <PORT>.");
+                std::process::exit(1);
+            }
         }
     };
 
-    let url = format!("http://{}", addr);
-    println!("  [✓] Studio Web UI:  {}", url);
-    println!("  [✓] MCP Endpoint:   {}/api/mcp", url);
-    println!("  [✓] Health Check:   {}/api/health", url);
+    let url = format!("http://127.0.0.1:{}", port);
+    println!("  [OK] Studio Web UI:  {}", url);
+    println!("  [OK] MCP Endpoint:   {}/api/mcp", url);
+    println!("  [OK] Health Check:   {}/api/health", url);
     println!("========================================================================");
     println!("  Press Ctrl+C to terminate.");
 
@@ -134,7 +150,7 @@ fn open_browser(url: &str) {
     #[cfg(target_os = "macos")]
     let _ = std::process::Command::new("open").arg(url).spawn();
     #[cfg(target_os = "windows")]
-    let _ = std::process::Command::new("cmd").args(["/C", "start", url]).spawn();
+    let _ = std::process::Command::new("cmd").args(["/C", "start", "", url]).spawn();
 }
 
 fn handle_http_client(mut stream: TcpStream, state: &StudioState) {

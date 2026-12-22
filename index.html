@@ -1,22 +1,27 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sema (v0.2.5): Offline Swahili Grammar Engine, Concord Studio &amp; Academy | Nama Research Lab</title>
-  <meta name="description" content="Sema v0.2.5 is an open-source, rule-based Swahili language engine written in Rust. Build and analyze Swahili verbs across 18 noun classes in under 1 microsecond, lock clinical dosages against AI drift, and learn Swahili grammar offline.">
-  <meta name="keywords" content="Sema, Swahili NLP, Swahili grammar engine, Swahili verb synthesizer, Bantu noun classes, Swahili morphology, Swahili concord, clinical term shielding, offline AI Africa, Nama Research Lab, Rust NLP, Model Context Protocol">
+  <title>Sema (v0.2.6 · 2.5.1): Offline Swahili Grammar Engine, Windows &amp; Apple Studio | Nama Research Lab</title>
+  <meta name="description"
+    content="Sema v0.2.6 (2.5.1 public release) is an open-source, rule-based Swahili language engine written in Rust for Windows, Apple macOS, and Linux. Build and analyze Swahili verbs across 18 noun classes in under 1 microsecond, lock clinical dosages against AI drift, and learn Swahili grammar offline.">
+  <meta name="keywords"
+    content="Sema, Swahili NLP, Swahili grammar engine, Swahili verb synthesizer, Bantu noun classes, Swahili morphology, Swahili concord, clinical term shielding, offline AI Africa, Nama Research Lab, Rust NLP, Model Context Protocol">
   <meta name="author" content="Nama Research Lab">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="theme-color" content="#C2410C">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23C2410C'/><text x='50' y='67' font-size='56' font-family='sans-serif' font-weight='bold' text-anchor='middle' fill='white'>S</text></svg>">
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23C2410C'/><text x='50' y='67' font-size='56' font-family='sans-serif' font-weight='bold' text-anchor='middle' fill='white'>S</text></svg>">
   <link rel="canonical" href="https://nama-researchlab.github.io/Sema/">
 
   <!-- Open Graph / Social Sharing -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Sema: Nama Research Lab">
-  <meta property="og:title" content="Sema (v0.2.5): Offline Swahili Grammar Engine &amp; Interactive Studio">
-  <meta property="og:description" content="Rule-based Swahili verb synthesis, 7-slot verb analyzer, and clinical dosage token shielding running 100% offline in under 1 microsecond.">
+  <meta property="og:title" content="Sema (v0.2.6 · 2.5.1): Offline Swahili Grammar Engine &amp; Interactive Studio">
+  <meta property="og:description"
+    content="Rule-based Swahili verb synthesis, 7-slot verb analyzer, and clinical dosage token shielding running 100% offline in under 1 microsecond.">
   <meta property="og:url" content="https://nama-researchlab.github.io/Sema/">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="sw_KE">
@@ -24,8 +29,9 @@
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Sema (v0.2.5): Offline Swahili Grammar Engine &amp; Studio">
-  <meta name="twitter:description" content="Generate and verify Swahili verbs from structured grammar slots in 0.78 µs, protect clinical terms from LLM drift, and explore 19,717 offline dictionary lemmas.">
+  <meta name="twitter:title" content="Sema (v0.2.6 · 2.5.1): Offline Swahili Grammar Engine &amp; Studio">
+  <meta name="twitter:description"
+    content="Generate and verify Swahili verbs from structured grammar slots in 0.78 µs, protect clinical terms from LLM drift, and explore 19,717 offline dictionary lemmas.">
 
   <!-- Structured Data (JSON-LD) -->
   <script type="application/ld+json">
@@ -35,12 +41,12 @@
       {
         "@type": "SoftwareSourceCode",
         "name": "Sema",
-        "version": "0.2.5",
+        "version": "0.2.6",
         "description": "Offline rule-based Swahili morphological synthesizer, verb slot analyzer, and dictionary term protector written in Rust.",
         "codeRepository": "https://github.com/Nama-ResearchLab/Sema",
         "url": "https://nama-researchlab.github.io/Sema/",
         "programmingLanguage": "Rust",
-        "license": "https://opensource.org/licenses/MIT",
+        "license": "https://www.apache.org/licenses/LICENSE-2.0",
         "author": {
           "@type": "Organization",
           "name": "Nama Research Lab",
@@ -52,7 +58,7 @@
         "name": "Sema Language Studio Pro",
         "url": "https://nama-researchlab.github.io/Sema/#studio",
         "applicationCategory": "DeveloperApplication",
-        "operatingSystem": "Linux, macOS, Windows, Web Browser",
+        "operatingSystem": "Windows (x64), Apple macOS (Silicon & Intel), Linux, Web Browser",
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -75,7 +81,9 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
   <style>
     :root,
@@ -162,7 +170,9 @@
       transition: background-color 0.25s ease, color 0.2s ease;
     }
 
-    .grid-overlay { display: none; }
+    .grid-overlay {
+      display: none;
+    }
 
     .container {
       position: relative;
@@ -189,8 +199,13 @@
       gap: 20px;
     }
 
-    [data-version-theme="v0.2.0"] header { background: rgba(243, 250, 249, 0.88); }
-    [data-version-theme="v0.1.0"] header { background: rgba(245, 246, 252, 0.88); }
+    [data-version-theme="v0.2.0"] header {
+      background: rgba(243, 250, 249, 0.88);
+    }
+
+    [data-version-theme="v0.1.0"] header {
+      background: rgba(245, 246, 252, 0.88);
+    }
 
     .logo-container {
       display: flex;
@@ -224,7 +239,11 @@
         text-align: center;
         gap: 12px;
       }
-      .logo-container, .header-actions-right { justify-self: center; }
+
+      .logo-container,
+      .header-actions-right {
+        justify-self: center;
+      }
     }
 
     .logo-text {
@@ -317,8 +336,15 @@
     }
 
     @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(4px); }
-      to { opacity: 1; transform: translateY(0); }
+      from {
+        opacity: 0;
+        transform: translateY(4px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
     }
 
     /* Common Buttons */
@@ -1075,7 +1101,10 @@
       color: var(--text-main);
     }
 
-    select, input[type="text"], textarea, .clay-input {
+    select,
+    input[type="text"],
+    textarea,
+    .clay-input {
       font-family: 'Plus Jakarta Sans', sans-serif;
       font-size: 13.5px;
       padding: 10px 14px;
@@ -1088,7 +1117,10 @@
       transition: border-color 0.15s ease, box-shadow 0.15s ease;
     }
 
-    select:focus, input[type="text"]:focus, textarea:focus, .clay-input:focus {
+    select:focus,
+    input[type="text"]:focus,
+    textarea:focus,
+    .clay-input:focus {
       border-color: var(--teal);
       box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.12);
     }
@@ -1872,9 +1904,17 @@
       flex-shrink: 0;
     }
 
-    .status-dot.supported { background: #0D9488; }
-    .status-dot.partial { background: #D97706; }
-    .status-dot.unsupported { background: #94A3B8; }
+    .status-dot.supported {
+      background: #0D9488;
+    }
+
+    .status-dot.partial {
+      background: #D97706;
+    }
+
+    .status-dot.unsupported {
+      background: #94A3B8;
+    }
 
     .scope-grid {
       display: grid;
@@ -1898,7 +1938,8 @@
       letter-spacing: -0.01em;
     }
 
-    .scope-card p, .scope-card li {
+    .scope-card p,
+    .scope-card li {
       font-size: 13px;
       color: var(--text-muted);
       line-height: 1.6;
@@ -1972,7 +2013,8 @@
         margin: 0;
       }
 
-      html, body {
+      html,
+      body {
         background: #FFFFFF !important;
         background-image: none !important;
         color: #0F172A !important;
@@ -2223,7 +2265,9 @@
       box-shadow: 0 12px 28px -10px var(--ver-shadow, rgba(194, 65, 12, 0.25));
     }
 
-    .ver-color-ribbon { display: none; }
+    .ver-color-ribbon {
+      display: none;
+    }
 
     .ver-card-body {
       padding: 18px 4px 12px 0;
@@ -2448,10 +2492,10 @@
       background-size: cover;
       background-position: 74% center;
       opacity: 0.42;
-      -webkit-mask-image: linear-gradient(95deg, transparent 8%, rgba(0,0,0,0.45) 45%, rgba(0,0,0,0.92) 85%, rgba(0,0,0,0.6) 100%),
-                          linear-gradient(180deg, rgba(0,0,0,0.88) 40%, transparent 98%);
+      -webkit-mask-image: linear-gradient(95deg, transparent 8%, rgba(0, 0, 0, 0.45) 45%, rgba(0, 0, 0, 0.92) 85%, rgba(0, 0, 0, 0.6) 100%),
+        linear-gradient(180deg, rgba(0, 0, 0, 0.88) 40%, transparent 98%);
       -webkit-mask-composite: source-in;
-      mask-image: linear-gradient(95deg, transparent 8%, rgba(0,0,0,0.45) 45%, rgba(0,0,0,0.92) 85%, rgba(0,0,0,0.6) 100%);
+      mask-image: linear-gradient(95deg, transparent 8%, rgba(0, 0, 0, 0.45) 45%, rgba(0, 0, 0, 0.92) 85%, rgba(0, 0, 0, 0.6) 100%);
       pointer-events: none;
       z-index: 0;
     }
@@ -2536,8 +2580,14 @@
     }
 
     @media (max-width: 768px) {
-      .a16z-live-stats-band { grid-template-columns: 1fr; gap: 18px; }
-      .hero-bg-photo-bleed { opacity: 0.22; }
+      .a16z-live-stats-band {
+        grid-template-columns: 1fr;
+        gap: 18px;
+      }
+
+      .hero-bg-photo-bleed {
+        opacity: 0.22;
+      }
     }
 
     [data-version-theme="v0.2.0"] .hero-bleed-wrap {
@@ -2609,16 +2659,37 @@
     }
 
     @media (max-width: 768px) {
-      .central-indent { padding: 0 18px; }
-      .hero-bleed-wrap { padding: 34px 0 40px; }
-      .flow-bleed-band, .dispatches-bleed-band, .versions-bleed-band { padding: 38px 0; }
+      .central-indent {
+        padding: 0 18px;
+      }
+
+      .hero-bleed-wrap {
+        padding: 34px 0 40px;
+      }
+
+      .flow-bleed-band,
+      .dispatches-bleed-band,
+      .versions-bleed-band {
+        padding: 38px 0;
+      }
     }
 
     /* Adaptive Persona & Depth Visibility */
-    .expert-only { display: none !important; }
-    html[data-depth="expert"] .expert-only { display: inline-flex !important; }
-    html[data-depth="expert"] .expert-block.expert-only { display: block !important; }
-    html[data-depth="simple"] .builder-up { display: none !important; }
+    .expert-only {
+      display: none !important;
+    }
+
+    html[data-depth="expert"] .expert-only {
+      display: inline-flex !important;
+    }
+
+    html[data-depth="expert"] .expert-block.expert-only {
+      display: block !important;
+    }
+
+    html[data-depth="simple"] .builder-up {
+      display: none !important;
+    }
 
     .depth-switcher-bar {
       display: inline-flex;
@@ -2755,9 +2826,11 @@
         justify-content: center;
         padding-top: env(safe-area-inset-top, 0);
       }
+
       .onboard-backdrop.open {
         align-items: flex-start;
       }
+
       .onboard-modal {
         width: 100%;
         max-width: none;
@@ -2768,40 +2841,50 @@
         box-sizing: border-box;
         -webkit-overflow-scrolling: touch;
       }
+
       .onboard-progress {
         gap: 6px;
         margin-bottom: 14px;
       }
+
       .onboard-step-bar {
         height: 4px;
       }
+
       #onboard-step-label {
         font-size: 12px;
       }
+
       .onboard-modal h2,
       #onboard-q-title {
         font-size: 20px !important;
         line-height: 1.25;
       }
+
       #onboard-q-sub {
         font-size: 13px !important;
       }
+
       .onboard-options {
         gap: 10px;
         margin: 16px 0 18px;
       }
+
       .onboard-opt-btn {
         min-height: 56px;
         padding: 16px 16px;
         border-radius: 14px;
         gap: 10px;
       }
+
       .onboard-opt-title {
         font-size: 15px;
       }
+
       .onboard-opt-sub {
         font-size: 13px;
       }
+
       .onboard-opt-btn span {
         font-size: 16px;
       }
@@ -2892,8 +2975,13 @@
     }
 
     @keyframes flowPulseScroll {
-      from { stroke-dashoffset: 68; }
-      to { stroke-dashoffset: 0; }
+      from {
+        stroke-dashoffset: 68;
+      }
+
+      to {
+        stroke-dashoffset: 0;
+      }
     }
 
     .flow-node-box {
@@ -3050,8 +3138,17 @@
     }
 
     @keyframes liveBeat {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.45; transform: scale(1.25); }
+
+      0%,
+      100% {
+        opacity: 1;
+        transform: scale(1);
+      }
+
+      50% {
+        opacity: 0.45;
+        transform: scale(1.25);
+      }
     }
 
     /* Academy Lesson Flowpipe Header */
@@ -3064,75 +3161,164 @@
     }
 
     @media (max-width: 960px) {
-      .before-after-grid, .dispatches-grid { grid-template-columns: 1fr; }
-      .studio-audio-console { grid-template-columns: 1fr; }
-      .control-panel { border-right: none; border-bottom: 1px solid var(--border); padding: 0 0 20px; }
+
+      .before-after-grid,
+      .dispatches-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .studio-audio-console {
+        grid-template-columns: 1fr;
+      }
+
+      .control-panel {
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+        padding: 0 0 20px;
+      }
     }
 
     @media (max-width: 960px) {
-      .editorial-hero-grid { grid-template-columns: 1fr; gap: 26px; padding-top: 24px; }
-      .hero-copy h1 { font-size: 38px; }
-      .hero-copy h1 em { font-size: 44px; }
-      .versions-grid, .plain-overview-strip { grid-template-columns: 1fr; }
+      .editorial-hero-grid {
+        grid-template-columns: 1fr;
+        gap: 26px;
+        padding-top: 24px;
+      }
+
+      .hero-copy h1 {
+        font-size: 38px;
+      }
+
+      .hero-copy h1 em {
+        font-size: 44px;
+      }
+
+      .versions-grid,
+      .plain-overview-strip {
+        grid-template-columns: 1fr;
+      }
     }
 
     /* Responsive Breakdown */
     @media (max-width: 960px) {
-      .container { padding: 0 16px; }
-      .features-grid, .scope-grid { grid-template-columns: 1fr; }
-      .course-layout { grid-template-columns: 1fr; }
-      .studio-row, .builder-grid { grid-template-columns: 1fr; }
-      .benchmarks-grid { grid-template-columns: repeat(2, 1fr); }
-      .matrix-grid, .analyzer-grid { grid-template-columns: repeat(2, 1fr); }
-      .studio-audio-console { grid-template-columns: 1fr; }
-      .pipeline-steps { grid-template-columns: repeat(2, 1fr); }
-      .pipeline-detail-card { grid-template-columns: 1fr; }
+      .container {
+        padding: 0 16px;
+      }
+
+      .features-grid,
+      .scope-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .course-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .studio-row,
+      .builder-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .benchmarks-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .matrix-grid,
+      .analyzer-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .studio-audio-console {
+        grid-template-columns: 1fr;
+      }
+
+      .pipeline-steps {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .pipeline-detail-card {
+        grid-template-columns: 1fr;
+      }
     }
 
     @media (max-width: 640px) {
-      .hero h1 { font-size: 32px; }
-      .benchmarks-grid { grid-template-columns: 1fr; }
-      .matrix-grid, .analyzer-grid { grid-template-columns: 1fr; }
-      .benchmark-stats-row { grid-template-columns: repeat(2, 1fr); }
-      .course-main { padding: 22px 18px; }
+      .hero h1 {
+        font-size: 32px;
+      }
+
+      .benchmarks-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .matrix-grid,
+      .analyzer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .benchmark-stats-row {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .course-main {
+        padding: 22px 18px;
+      }
     }
   </style>
 </head>
+
 <body>
 
   <div class="grid-overlay" aria-hidden="true"></div>
   <!-- Cervos-Inspired Focus Spotlight Reader Modal -->
-  <div class="onboard-backdrop" id="focus-story-backdrop" role="dialog" aria-modal="true" aria-labelledby="focus-story-title" onclick="if(event.target===this) closeFocusStory();">
+  <div class="onboard-backdrop" id="focus-story-backdrop" role="dialog" aria-modal="true"
+    aria-labelledby="focus-story-title" onclick="if(event.target===this) closeFocusStory();">
     <div class="onboard-modal" style="max-width:740px; padding:36px;">
       <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px;">
-        <span style="font-size:11.5px; font-weight:800; text-transform:uppercase; letter-spacing:0.08em; color:var(--accent-dark);" id="focus-story-kicker">Field Dispatch</span>
-        <button type="button" onclick="closeFocusStory()" style="border:1px solid var(--border-strong); background:transparent; border-radius:6px; padding:5px 12px; font-size:12px; font-weight:700; cursor:pointer; font-family:inherit; color:var(--text-main);">Close</button>
+        <span
+          style="font-size:11.5px; font-weight:800; text-transform:uppercase; letter-spacing:0.08em; color:var(--accent-dark);"
+          id="focus-story-kicker">Field Dispatch</span>
+        <button type="button" onclick="closeFocusStory()"
+          style="border:1px solid var(--border-strong); background:transparent; border-radius:6px; padding:5px 12px; font-size:12px; font-weight:700; cursor:pointer; font-family:inherit; color:var(--text-main);">Close</button>
       </div>
-      <h2 id="focus-story-title" style="font-family:'Instrument Serif', Georgia, serif; font-size:38px; font-weight:400; line-height:1.12; color:var(--text-main); margin-bottom:16px;">Story Title</h2>
-      <p id="focus-story-lead" style="font-size:16.5px; line-height:1.7; color:var(--text-main); margin-bottom:18px;"></p>
-      <div id="focus-story-body" style="font-size:14.5px; line-height:1.75; color:var(--text-muted); border-top:1px solid var(--border); padding-top:18px; margin-bottom:22px;"></div>
+      <h2 id="focus-story-title"
+        style="font-family:'Instrument Serif', Georgia, serif; font-size:38px; font-weight:400; line-height:1.12; color:var(--text-main); margin-bottom:16px;">
+        Story Title</h2>
+      <p id="focus-story-lead" style="font-size:16.5px; line-height:1.7; color:var(--text-main); margin-bottom:18px;">
+      </p>
+      <div id="focus-story-body"
+        style="font-size:14.5px; line-height:1.75; color:var(--text-muted); border-top:1px solid var(--border); padding-top:18px; margin-bottom:22px;">
+      </div>
       <div id="focus-story-actions" style="display:flex; gap:10px; flex-wrap:wrap; align-items:center;"></div>
     </div>
   </div>
 
   <!-- 3-Question Adaptive Entrance Onboarder -->
-  <div class="onboard-backdrop" id="sema-onboard-backdrop" role="dialog" aria-modal="true" aria-labelledby="onboard-q-title">
+  <div class="onboard-backdrop" id="sema-onboard-backdrop" role="dialog" aria-modal="true"
+    aria-labelledby="onboard-q-title">
     <div class="onboard-modal">
       <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:12px;">
-        <span class="version-tag"><span class="ver-swatch"></span><span id="onboard-step-label">Question 1 of 3</span></span>
-        <button type="button" onclick="skipOnboarding()" style="border:none; background:none; color:var(--text-light); font-weight:700; font-size:12.5px; cursor:pointer; font-family:inherit;">Skip &rarr;</button>
+        <span class="version-tag"><span class="ver-swatch"></span><span id="onboard-step-label">Question 1 of
+            3</span></span>
+        <button type="button" onclick="skipOnboarding()"
+          style="border:none; background:none; color:var(--text-light); font-weight:700; font-size:12.5px; cursor:pointer; font-family:inherit;">Skip
+          &rarr;</button>
       </div>
       <div class="onboard-progress">
         <div class="onboard-step-bar active" id="ob-bar-1"></div>
         <div class="onboard-step-bar" id="ob-bar-2"></div>
         <div class="onboard-step-bar" id="ob-bar-3"></div>
       </div>
-      <h2 id="onboard-q-title" style="font-size:24px; font-weight:800; letter-spacing:-0.025em; color:var(--text-main);">What brings you to Sema today?</h2>
-      <p id="onboard-q-sub" style="font-size:13.5px; color:var(--text-muted); margin-top:4px;">We'll adapt every word, workbench tool, and explanation to fit you.</p>
+      <h2 id="onboard-q-title"
+        style="font-size:24px; font-weight:800; letter-spacing:-0.025em; color:var(--text-main);">What brings you to
+        Sema today?</h2>
+      <p id="onboard-q-sub" style="font-size:13.5px; color:var(--text-muted); margin-top:4px;">We'll adapt every word,
+        workbench tool, and explanation to fit you.</p>
       <div class="onboard-options" id="onboard-options-list"></div>
       <div style="display:flex; justify-content:space-between; align-items:center;">
-        <button type="button" class="btn-secondary" id="onboard-back-btn" onclick="prevOnboardStep()" style="padding:8px 16px; font-size:12.5px; visibility:hidden;">&larr; Back</button>
-        <span style="font-size:12px; color:var(--text-light);">You can switch between Simple, Builder &amp; Full Spec anytime.</span>
+        <button type="button" class="btn-secondary" id="onboard-back-btn" onclick="prevOnboardStep()"
+          style="padding:8px 16px; font-size:12.5px; visibility:hidden;">&larr; Back</button>
+        <span style="font-size:12px; color:var(--text-light);">You can switch between Simple, Builder &amp; Full Spec
+          anytime.</span>
       </div>
     </div>
   </div>
@@ -3156,13 +3342,16 @@
       </nav>
 
       <div class="header-actions-right">
-        <select id="header-depth-select" aria-label="View Complexity" onchange="setAudienceDepth(this.value)" style="padding:5px 10px; font-size:12px; font-weight:700; border-radius:6px; border:1px solid var(--border-strong); background:transparent; color:var(--text-main); cursor:pointer;">
+        <select id="header-depth-select" aria-label="View Complexity" onchange="setAudienceDepth(this.value)"
+          style="padding:5px 10px; font-size:12px; font-weight:700; border-radius:6px; border:1px solid var(--border-strong); background:transparent; color:var(--text-main); cursor:pointer;">
           <option value="simple">View: Simple</option>
           <option value="balanced">View: Builder</option>
           <option value="expert">View: Full Spec</option>
         </select>
-        <button type="button" id="reopen-onboard-btn" onclick="openOnboardQuiz();" style="border:none; background:transparent; color:var(--text-muted); font-size:12px; font-weight:700; cursor:pointer; font-family:inherit; padding:4px 6px;">Guide</button>
-        <a href="https://github.com/Nama-ResearchLab/Sema" class="btn-github" target="_blank" rel="noopener" style="margin-left:0; padding:6px 12px; border-radius:6px; font-size:12px;">GitHub</a>
+        <button type="button" id="reopen-onboard-btn" onclick="openOnboardQuiz();"
+          style="border:none; background:transparent; color:var(--text-muted); font-size:12px; font-weight:700; cursor:pointer; font-family:inherit; padding:4px 6px;">Guide</button>
+        <a href="https://github.com/Nama-ResearchLab/Sema" class="btn-github" target="_blank" rel="noopener"
+          style="margin-left:0; padding:6px 12px; border-radius:6px; font-size:12px;">GitHub</a>
       </div>
     </header>
 
@@ -3176,19 +3365,25 @@
         <canvas id="hero-savanna-canvas" aria-hidden="true"></canvas>
         <div class="central-indent">
           <div class="a16z-hero-copy">
-            <div style="font-size:12px; font-weight:700; color:var(--accent-dark); margin-bottom:16px; letter-spacing:0.06em; text-transform:uppercase; display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
-              <span id="hero-version-banner">Sema v0.2.5 · Nama Research Lab · Offline Swahili Engine</span>
-              <button type="button" onclick="jumpToVersions()" style="border:none; background:transparent; color:var(--accent); font-weight:800; font-size:11.5px; cursor:pointer; font-family:inherit; border-bottom:1px solid var(--accent-border);" id="header-ver-label">v0.2.5 · Terracotta</button>
+            <div
+              style="font-size:12px; font-weight:700; color:var(--accent-dark); margin-bottom:16px; letter-spacing:0.06em; text-transform:uppercase; display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+              <span id="hero-version-banner">Sema v0.2.6 (2.5.1) · Nama Research Lab · Offline Swahili Engine</span>
+              <button type="button" onclick="jumpToVersions()"
+                style="border:none; background:transparent; color:var(--accent); font-weight:800; font-size:11.5px; cursor:pointer; font-family:inherit; border-bottom:1px solid var(--accent-border);"
+                id="header-ver-label">v0.2.6 (2.5.1) · Terracotta</button>
             </div>
             <h1 id="hero-dynamic-title">Swahili grammar that lives <em>on your device.</em></h1>
             <p id="hero-dynamic-sub">
-              Build natural Swahili sentences and protect critical medical dosages on device without cloud guesses, broken negations, or arbitrary word cuts.
+              Build natural Swahili sentences and protect critical medical dosages on device without cloud guesses,
+              broken negations, or arbitrary word cuts.
             </p>
 
             <div style="display:flex; gap:14px; flex-wrap:wrap; align-items:center;">
               <button class="btn-primary" onclick="showPage('page-studio')">Open Studio</button>
               <button class="btn-secondary" onclick="showPage('page-course')">Explore Academy</button>
-              <button type="button" onclick="jumpToVersions()" style="border:none; background:transparent; color:var(--text-main); font-weight:700; font-size:13.5px; cursor:pointer; padding:10px 4px; border-bottom:1px solid var(--border-strong); font-family:inherit;">Releases &amp; Packs &rarr;</button>
+              <button type="button" onclick="jumpToVersions()"
+                style="border:none; background:transparent; color:var(--text-main); font-weight:700; font-size:13.5px; cursor:pointer; padding:10px 4px; border-bottom:1px solid var(--border-strong); font-family:inherit;">Releases
+                &amp; Packs &rarr;</button>
             </div>
           </div>
 
@@ -3200,7 +3395,8 @@
                 <span id="presence-total-count">1</span>
               </div>
               <div class="a16z-stat-label">Open Right Now</div>
-              <div class="a16z-stat-sub">Every gentle pulse is an active workspace checking or building Swahili today.</div>
+              <div class="a16z-stat-sub">Every gentle pulse is an active workspace checking or building Swahili today.
+              </div>
             </div>
 
             <div class="a16z-stat-cell">
@@ -3225,62 +3421,92 @@
       <!-- BAND 2: Helpful Live Token-Trace Walkthrough (Unboxed on Open White Ground) -->
       <section class="full-bleed-band flow-bleed-band" id="live-flowpipe-section">
         <div class="central-indent">
-          <div style="display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:18px; margin-bottom:26px;">
+          <div
+            style="display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:18px; margin-bottom:26px;">
             <div>
-              <div style="font-size:11.5px; font-weight:800; color:var(--accent-dark); text-transform:uppercase; letter-spacing:0.06em; margin-bottom:6px;">See It Catch Mistakes</div>
-              <h2 id="flowpipe-main-title" style="font-size:clamp(26px, 3.2vw, 36px); font-weight:800; letter-spacing:-0.03em; color:var(--text-main); line-height:1.12;">Trace what happens inside a single Swahili note</h2>
+              <div
+                style="font-size:11.5px; font-weight:800; color:var(--accent-dark); text-transform:uppercase; letter-spacing:0.06em; margin-bottom:6px;">
+                See It Catch Mistakes</div>
+              <h2 id="flowpipe-main-title"
+                style="font-size:clamp(26px, 3.2vw, 36px); font-weight:800; letter-spacing:-0.03em; color:var(--text-main); line-height:1.12;">
+                Trace what happens inside a single Swahili note</h2>
             </div>
             <p style="font-size:14.5px; color:var(--text-muted); max-width:410px;" id="flowpipe-main-sub">
-              Pick a real sentence or type your own below to see why small AI slips on negation and dosages, and what Sema locks instead.
+              Pick a real sentence or type your own below to see why small AI slips on negation and dosages, and what
+              Sema locks instead.
             </p>
           </div>
 
-          <div style="display:flex; gap:18px; flex-wrap:wrap; border-bottom:1px solid var(--border); padding-bottom:10px; margin-bottom:22px;">
-            <button type="button" class="subtab-btn flowpipe-chip active" onclick="runLiveFlowScenario('dosage', this)">Dosage &amp; Negation</button>
-            <button type="button" class="subtab-btn flowpipe-chip" onclick="runLiveFlowScenario('typo', this)">Misspelled Medicine</button>
-            <button type="button" class="subtab-btn flowpipe-chip" onclick="runLiveFlowScenario('clause', this)">Noun Class Chain</button>
-            <button type="button" class="subtab-btn flowpipe-chip" onclick="runLiveFlowScenario('rel', this)">Future Relative</button>
+          <div
+            style="display:flex; gap:18px; flex-wrap:wrap; border-bottom:1px solid var(--border); padding-bottom:10px; margin-bottom:22px;">
+            <button type="button" class="subtab-btn flowpipe-chip active"
+              onclick="runLiveFlowScenario('dosage', this)">Dosage &amp; Negation</button>
+            <button type="button" class="subtab-btn flowpipe-chip"
+              onclick="runLiveFlowScenario('typo', this)">Misspelled Medicine</button>
+            <button type="button" class="subtab-btn flowpipe-chip" onclick="runLiveFlowScenario('clause', this)">Noun
+              Class Chain</button>
+            <button type="button" class="subtab-btn flowpipe-chip" onclick="runLiveFlowScenario('rel', this)">Future
+              Relative</button>
           </div>
 
           <div style="display:flex; gap:12px; flex-wrap:wrap; margin-bottom:28px;">
-            <input type="text" id="live-flow-input" value="Usimpe mtoto Paracetamol 500mg bila ushauri." style="flex:1 1 280px; border:none; border-bottom:2px solid var(--border-strong); border-radius:0; background:transparent; font-size:20px; font-weight:700; padding:10px 0;" placeholder="Type any Swahili sentence with numbers, drugs, or negations..." oninput="runLiveFlowCustom()">
+            <input type="text" id="live-flow-input" value="Usimpe mtoto Paracetamol 500mg bila ushauri."
+              style="flex:1 1 280px; border:none; border-bottom:2px solid var(--border-strong); border-radius:0; background:transparent; font-size:20px; font-weight:700; padding:10px 0;"
+              placeholder="Type any Swahili sentence with numbers, drugs, or negations..."
+              oninput="runLiveFlowCustom()">
             <button type="button" class="btn-primary" onclick="triggerFlowSurge()">Trace Words</button>
           </div>
 
           <!-- Crisp Inline Interactive Conductive Conduit (Directly ties Input Words to Rules, NO useless schematic boxes!) -->
           <div style="margin-bottom:26px;">
-            <svg id="live-flowpipe-svg" viewBox="0 0 960 66" width="100%" style="height:auto; display:block;" role="img" aria-label="Signal pulse line">
-              <path d="M 10 33 C 240 12, 480 54, 950 33" class="flow-conduit-bg"/>
-              <path id="pipe-1" d="M 10 33 C 240 12, 480 54, 950 33" class="flow-conduit-pulse surge"/>
-              <circle cx="10" cy="33" r="5" fill="var(--accent)"/>
-              <circle cx="320" cy="26" r="5" fill="var(--accent)" onclick="inspectFlowNode(1)" style="cursor:pointer;"/>
-              <circle cx="640" cy="40" r="5" fill="var(--accent)" onclick="inspectFlowNode(2)" style="cursor:pointer;"/>
-              <circle cx="950" cy="33" r="6" fill="#047857" onclick="inspectFlowNode(4)" style="cursor:pointer;"/>
+            <svg id="live-flowpipe-svg" viewBox="0 0 960 66" width="100%" style="height:auto; display:block;" role="img"
+              aria-label="Signal pulse line">
+              <path d="M 10 33 C 240 12, 480 54, 950 33" class="flow-conduit-bg" />
+              <path id="pipe-1" d="M 10 33 C 240 12, 480 54, 950 33" class="flow-conduit-pulse surge" />
+              <circle cx="10" cy="33" r="5" fill="var(--accent)" />
+              <circle cx="320" cy="26" r="5" fill="var(--accent)" onclick="inspectFlowNode(1)"
+                style="cursor:pointer;" />
+              <circle cx="640" cy="40" r="5" fill="var(--accent)" onclick="inspectFlowNode(2)"
+                style="cursor:pointer;" />
+              <circle cx="950" cy="33" r="6" fill="#047857" onclick="inspectFlowNode(4)" style="cursor:pointer;" />
             </svg>
-            <div style="display:grid; grid-template-columns:repeat(3, 1fr); gap:16px; margin-top:8px; font-size:12.5px; color:var(--text-muted);">
-              <div onclick="inspectFlowNode(1)" style="cursor:pointer;"><strong style="color:var(--text-main);">1. Lock Entities:</strong> <span id="fnode-1-sub">Locks 500mg, Paracetamol</span></div>
-              <div onclick="inspectFlowNode(2)" style="cursor:pointer;"><strong style="color:var(--text-main);">2. Check Prefix:</strong> <span id="fnode-2-sub">Negation + class safe</span></div>
-              <div onclick="inspectFlowNode(4)" style="cursor:pointer;"><strong style="color:var(--text-main);">3. Restore Exact:</strong> <span id="fnode-4-sub">Tokens restored 100%</span></div>
+            <div
+              style="display:grid; grid-template-columns:repeat(3, 1fr); gap:16px; margin-top:8px; font-size:12.5px; color:var(--text-muted);">
+              <div onclick="inspectFlowNode(1)" style="cursor:pointer;"><strong style="color:var(--text-main);">1. Lock
+                  Entities:</strong> <span id="fnode-1-sub">Locks 500mg, Paracetamol</span></div>
+              <div onclick="inspectFlowNode(2)" style="cursor:pointer;"><strong style="color:var(--text-main);">2. Check
+                  Prefix:</strong> <span id="fnode-2-sub">Negation + class safe</span></div>
+              <div onclick="inspectFlowNode(4)" style="cursor:pointer;"><strong style="color:var(--text-main);">3.
+                  Restore Exact:</strong> <span id="fnode-4-sub">Tokens restored 100%</span></div>
             </div>
             <div id="fnode-0-sub" style="display:none;"></div>
             <div id="fnode-3-sub" style="display:none;"></div>
           </div>
 
-          <div id="flow-node-inspector" style="padding:10px 0; border-top:1px solid var(--border); font-size:13.5px; color:var(--text-muted); margin-bottom:24px;">
-            <strong>Active Trace:</strong> Protecting exact entities first (<code>Paracetamol -> [#T1]</code>, <code>500mg -> [#N1]</code>) so smaller models can never alter them.
+          <div id="flow-node-inspector"
+            style="padding:10px 0; border-top:1px solid var(--border); font-size:13.5px; color:var(--text-muted); margin-bottom:24px;">
+            <strong>Active Trace:</strong> Protecting exact entities first (<code>Paracetamol -> [#T1]</code>,
+            <code>500mg -> [#N1]</code>) so smaller models can never alter them.
           </div>
 
           <!-- Open Unboxed Before / After Typography Columns -->
-          <div style="display:grid; grid-template-columns:1fr 1fr; gap:36px; border-top:1px solid var(--border); padding-top:22px;">
+          <div
+            style="display:grid; grid-template-columns:1fr 1fr; gap:36px; border-top:1px solid var(--border); padding-top:22px;">
             <div>
-              <div style="font-size:11px; font-weight:800; text-transform:uppercase; letter-spacing:0.06em; color:#B91C1C; margin-bottom:8px;">Without Safeguards</div>
+              <div
+                style="font-size:11px; font-weight:800; text-transform:uppercase; letter-spacing:0.06em; color:#B91C1C; margin-bottom:8px;">
+                Without Safeguards</div>
               <div id="compare-risk-out" style="font-size:16px; font-weight:600; color:#7F1D1D; line-height:1.6;">
-                "Mpe mtoto Paracetamol 50mg..." Slips on Swahili negation <em>usimpe</em> or drops digits under low memory.
+                "Mpe mtoto Paracetamol 50mg..." Slips on Swahili negation <em>usimpe</em> or drops digits under low
+                memory.
               </div>
             </div>
             <div style="border-left:1px solid var(--border); padding-left:28px;">
-              <div style="font-size:11px; font-weight:800; text-transform:uppercase; letter-spacing:0.06em; color:var(--accent-dark); margin-bottom:8px;">Protected by Sema</div>
-              <div id="compare-safe-out" style="font-size:16px; font-weight:700; color:var(--text-main); font-family:'JetBrains Mono',monospace; line-height:1.6;">
+              <div
+                style="font-size:11px; font-weight:800; text-transform:uppercase; letter-spacing:0.06em; color:var(--accent-dark); margin-bottom:8px;">
+                Protected by Sema</div>
+              <div id="compare-safe-out"
+                style="font-size:16px; font-weight:700; color:var(--text-main); font-family:'JetBrains Mono',monospace; line-height:1.6;">
                 Usimpe mtoto [#T1] [#N1] bila ushauri. -> Exact values restored.
               </div>
             </div>
@@ -3291,251 +3517,433 @@
       <!-- BAND 3: Full-Bleed Field Dispatches & Versions Spine -->
       <section class="full-bleed-band dispatches-bleed-band">
         <div class="central-indent">
-      <!-- Curated Field Dispatches (Cervos / KAMBi Editorial Craft) -->
-      <section class="dispatches-board" id="dispatches-board">
-        <div style="display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:12px;">
-          <div>
-            <span class="version-tag"><span class="ver-swatch"></span>Sema Field Dispatches</span>
-            <h2 style="font-size:26px; font-weight:800; color:var(--text-main); margin-top:6px;">Short notes on why deterministic rules matter</h2>
-          </div>
-          <span style="font-size:12.5px; color:var(--text-muted);">Tap any dispatch card to read in full</span>
-        </div>
-
-        <div class="dispatches-grid">
-          <article class="dispatch-card" onclick="openFocusStory('d1')">
-            <div>
-              <div style="font-size:11px; font-weight:800; color:var(--accent-dark); text-transform:uppercase; letter-spacing:0.04em; margin-bottom:6px;">Dispatch 01 · Clinical Safety</div>
-              <h3 style="font-size:18px; font-weight:800; color:var(--text-main); margin-bottom:6px;">Why 500mg and "Usimpe" cannot be guessed</h3>
-              <p style="font-size:13.5px; color:var(--text-muted); line-height:1.6;">Subword tokenizers chop Swahili verbs in half. Dropping one two-letter prefix flips "Do not give" into "Give".</p>
-            </div>
-            <div style="font-size:12.5px; font-weight:700; color:var(--accent);">Read Story &rarr;</div>
-          </article>
-
-          <article class="dispatch-card" onclick="openFocusStory('d2')">
-            <div>
-              <div style="font-size:11px; font-weight:800; color:var(--accent-dark); text-transform:uppercase; letter-spacing:0.04em; margin-bottom:6px;">Dispatch 02 · Bantu Classes</div>
-              <h3 style="font-size:18px; font-weight:800; color:var(--text-main); margin-bottom:6px;">18 Noun Classes in 60 seconds</h3>
-              <p style="font-size:13.5px; color:var(--text-muted); line-height:1.6;">Why <em>kitabu changu kidogo</em> transforms cleanly into <em>vitabu vyangu vidogo</em> across adjectives, owners, and verbs.</p>
-            </div>
-            <div style="font-size:12.5px; font-weight:700; color:var(--accent);">Read Story &rarr;</div>
-          </article>
-
-          <article class="dispatch-card" onclick="openFocusStory('d3')">
-            <div>
-              <div style="font-size:11px; font-weight:800; color:var(--accent-dark); text-transform:uppercase; letter-spacing:0.04em; margin-bottom:6px;">Dispatch 03 · Honest Craft</div>
-              <h3 style="font-size:18px; font-weight:800; color:var(--text-main); margin-bottom:6px;">What happens outside the rulebook</h3>
-              <p style="font-size:13.5px; color:var(--text-muted); line-height:1.6;">Sema is an open-source research engine, not an autonomous doctor. Here is what rules cover cleanly and what they hand back.</p>
-            </div>
-            <div style="font-size:12.5px; font-weight:700; color:var(--accent);">Read Story &rarr;</div>
-          </article>
-        </div>
-      </section>
-
-      <!-- Versions & Downloads Showcase (Color-coded by release) -->
-      <section id="versions-showcase" class="versions-board">
-        <div class="versions-board-head">
-          <div>
-            <span class="version-tag">
-              <span class="ver-swatch"></span>
-              Version Colors &amp; Release Packs
-            </span>
-            <h2>From v0.1 to v0.2.5: each release wears its own color</h2>
-          </div>
-          <p style="font-size:13.5px; color:var(--text-muted); max-width:410px;">
-            Tap any version card to preview its color across the site, read what changed in plain English, and download that version's exact pack.
-          </p>
-        </div>
-
-        <div class="versions-grid">
-          <!-- v0.1.0 Card (Archival Indigo) -->
-          <article class="ver-card" id="ver-card-v0.1.0" style="--ver-color:#4338CA; --ver-dark:#3730A3; --ver-soft:#EEF2FF; --ver-border:#C7D2FE; --ver-shadow:rgba(67,56,202,0.22);">
-            <div class="ver-color-ribbon"></div>
-            <div class="ver-card-body">
-              <div class="ver-card-top">
-                <span class="ver-badge-chip">v0.1.0 · Archival Indigo</span>
-                <button type="button" class="ver-theme-btn" id="btn-theme-v0.1.0" onclick="setVersionTheme('v0.1.0')">Preview Color</button>
+          <!-- Curated Field Dispatches (Cervos / KAMBi Editorial Craft) -->
+          <section class="dispatches-board" id="dispatches-board">
+            <div style="display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:12px;">
+              <div>
+                <span class="version-tag"><span class="ver-swatch"></span>Sema Field Dispatches</span>
+                <h2 style="font-size:26px; font-weight:800; color:var(--text-main); margin-top:6px;">Short notes on why
+                  deterministic rules matter</h2>
               </div>
-              <div class="ver-title">First Offline Roots &amp; Verb Engine</div>
-              <p class="ver-story">
-                Where Sema started. Built a clean offline Swahili vocabulary list and first-generation verb conjugation rules so simple tense, subject, and object prefixes worked without an internet connection.
+              <span style="font-size:12.5px; color:var(--text-muted);">Tap any dispatch card to read in full</span>
+            </div>
+
+            <div class="dispatches-grid">
+              <article class="dispatch-card" onclick="openFocusStory('d1')">
+                <div>
+                  <div
+                    style="font-size:11px; font-weight:800; color:var(--accent-dark); text-transform:uppercase; letter-spacing:0.04em; margin-bottom:6px;">
+                    Dispatch 01 · Clinical Safety</div>
+                  <h3 style="font-size:18px; font-weight:800; color:var(--text-main); margin-bottom:6px;">Why 500mg and
+                    "Usimpe" cannot be guessed</h3>
+                  <p style="font-size:13.5px; color:var(--text-muted); line-height:1.6;">Subword tokenizers chop Swahili
+                    verbs in half. Dropping one two-letter prefix flips "Do not give" into "Give".</p>
+                </div>
+                <div style="font-size:12.5px; font-weight:700; color:var(--accent);">Read Story &rarr;</div>
+              </article>
+
+              <article class="dispatch-card" onclick="openFocusStory('d2')">
+                <div>
+                  <div
+                    style="font-size:11px; font-weight:800; color:var(--accent-dark); text-transform:uppercase; letter-spacing:0.04em; margin-bottom:6px;">
+                    Dispatch 02 · Bantu Classes</div>
+                  <h3 style="font-size:18px; font-weight:800; color:var(--text-main); margin-bottom:6px;">18 Noun
+                    Classes in 60 seconds</h3>
+                  <p style="font-size:13.5px; color:var(--text-muted); line-height:1.6;">Why <em>kitabu changu
+                      kidogo</em> transforms cleanly into <em>vitabu vyangu vidogo</em> across adjectives, owners, and
+                    verbs.</p>
+                </div>
+                <div style="font-size:12.5px; font-weight:700; color:var(--accent);">Read Story &rarr;</div>
+              </article>
+
+              <article class="dispatch-card" onclick="openFocusStory('d3')">
+                <div>
+                  <div
+                    style="font-size:11px; font-weight:800; color:var(--accent-dark); text-transform:uppercase; letter-spacing:0.04em; margin-bottom:6px;">
+                    Dispatch 03 · Honest Craft</div>
+                  <h3 style="font-size:18px; font-weight:800; color:var(--text-main); margin-bottom:6px;">What happens
+                    outside the rulebook</h3>
+                  <p style="font-size:13.5px; color:var(--text-muted); line-height:1.6;">Sema is an open-source research
+                    engine, not an autonomous doctor. Here is what rules cover cleanly and what they hand back.</p>
+                </div>
+                <div style="font-size:12.5px; font-weight:700; color:var(--accent);">Read Story &rarr;</div>
+              </article>
+            </div>
+          </section>
+
+          <!-- Versions & Downloads Showcase (Color-coded by release) -->
+          <section id="versions-showcase" class="versions-board">
+            <div class="versions-board-head">
+              <div>
+                <span class="version-tag">
+                  <span class="ver-swatch"></span>
+                  Version Colors &amp; Release Packs
+                </span>
+                <h2>From v0.1 to v0.2.6 (2.5.1): each release wears its own color</h2>
+              </div>
+              <p style="font-size:13.5px; color:var(--text-muted); max-width:410px;">
+                Tap any version card to preview its color across the site, read what changed in plain English, and
+                download that version's exact pack.
               </p>
-              <ul class="ver-highlights">
-                <li>19,717 distilled offline Swahili lemmas</li>
-                <li>Core subject, tense, and object verb slots</li>
-                <li>TOML morphology tables &amp; 88% verb test baseline</li>
-              </ul>
             </div>
-            <div class="ver-packs">
-              <div class="ver-packs-label">v0.1.0 Download Packs</div>
-              <div class="ver-packs-row">
-                <a class="pack-link-btn" href="https://github.com/Nama-ResearchLab/Sema/archive/76037c2.zip" target="_blank" rel="noopener">Source Pack (.zip)</a>
-                <a class="pack-link-btn" href="https://github.com/Nama-ResearchLab/Sema/tree/76037c2" target="_blank" rel="noopener">Browse v0.1 Tree</a>
-                <a class="pack-link-btn" href="https://github.com/Nama-ResearchLab/Sema/raw/76037c2/data/swahili.distilled.jsonl" target="_blank" rel="noopener">Word List (.jsonl)</a>
-              </div>
-            </div>
-          </article>
 
-          <!-- v0.2.0 Card (Lagoon Teal) -->
-          <article class="ver-card" id="ver-card-v0.2.0" style="--ver-color:#0D9488; --ver-dark:#0F766E; --ver-soft:#F0FDFA; --ver-border:#99F6E4; --ver-shadow:rgba(13,148,136,0.22);">
-            <div class="ver-color-ribbon"></div>
-            <div class="ver-card-body">
-              <div class="ver-card-top">
-                <span class="ver-badge-chip">v0.2.0 · Lagoon Teal</span>
-                <button type="button" class="ver-theme-btn" id="btn-theme-v0.2.0" onclick="setVersionTheme('v0.2.0')">Preview Color</button>
+            <div class="versions-grid">
+              <!-- v0.1.0 Card (Archival Indigo) -->
+              <article class="ver-card" id="ver-card-v0.1.0"
+                style="--ver-color:#4338CA; --ver-dark:#3730A3; --ver-soft:#EEF2FF; --ver-border:#C7D2FE; --ver-shadow:rgba(67,56,202,0.22);">
+                <div class="ver-color-ribbon"></div>
+                <div class="ver-card-body">
+                  <div class="ver-card-top">
+                    <span class="ver-badge-chip">v0.1.0 · Archival Indigo</span>
+                    <button type="button" class="ver-theme-btn" id="btn-theme-v0.1.0"
+                      onclick="setVersionTheme('v0.1.0')">Preview Color</button>
+                  </div>
+                  <div class="ver-title">First Offline Roots &amp; Verb Engine</div>
+                  <p class="ver-story">
+                    Where Sema started. Built a clean offline Swahili vocabulary list and first-generation verb
+                    conjugation rules so simple tense, subject, and object prefixes worked without an internet
+                    connection.
+                  </p>
+                  <ul class="ver-highlights">
+                    <li>19,717 distilled offline Swahili lemmas</li>
+                    <li>Core subject, tense, and object verb slots</li>
+                    <li>TOML morphology tables &amp; 88% verb test baseline</li>
+                  </ul>
+                </div>
+                <div class="ver-packs">
+                  <div class="ver-packs-label">v0.1.0 Download Packs</div>
+                  <div class="ver-packs-row">
+                    <a class="pack-link-btn" href="https://github.com/Nama-ResearchLab/Sema/archive/76037c2.zip"
+                      target="_blank" rel="noopener">Source Pack (.zip)</a>
+                    <a class="pack-link-btn" href="https://github.com/Nama-ResearchLab/Sema/tree/76037c2"
+                      target="_blank" rel="noopener">Browse v0.1 Tree</a>
+                    <a class="pack-link-btn"
+                      href="https://github.com/Nama-ResearchLab/Sema/raw/76037c2/data/swahili.distilled.jsonl"
+                      target="_blank" rel="noopener">Word List (.jsonl)</a>
+                  </div>
+                </div>
+              </article>
+
+              <!-- v0.2.0 Card (Lagoon Teal) -->
+              <article class="ver-card" id="ver-card-v0.2.0"
+                style="--ver-color:#0D9488; --ver-dark:#0F766E; --ver-soft:#F0FDFA; --ver-border:#99F6E4; --ver-shadow:rgba(13,148,136,0.22);">
+                <div class="ver-color-ribbon"></div>
+                <div class="ver-card-body">
+                  <div class="ver-card-top">
+                    <span class="ver-badge-chip">v0.2.0 · Lagoon Teal</span>
+                    <button type="button" class="ver-theme-btn" id="btn-theme-v0.2.0"
+                      onclick="setVersionTheme('v0.2.0')">Preview Color</button>
+                  </div>
+                  <div class="ver-title">Safety Locks, Studio &amp; Pi Binary</div>
+                  <p class="ver-story">
+                    Introduced Fact Guardian to lock dosages and units (<code>500mg</code>, <code>Paracetamol</code>)
+                    before translation, double-checked verbs for negation accuracy, and shipped the single-file browser
+                    Studio and Linux ARM64 build.
+                  </p>
+                  <ul class="ver-highlights">
+                    <li>Self-contained double-pass verb verification</li>
+                    <li>Clinical term &amp; dosage slot protector (58 tests)</li>
+                    <li>Standalone Studio HTML + Raspberry Pi binary</li>
+                  </ul>
+                </div>
+                <div class="ver-packs">
+                  <div class="ver-packs-label">v0.2.0 Download Packs</div>
+                  <div class="ver-packs-row">
+                    <a class="pack-link-btn" href="https://github.com/Nama-ResearchLab/Sema/archive/032d3fe.zip"
+                      target="_blank" rel="noopener">Source Pack (.zip)</a>
+                    <button type="button" class="pack-link-btn" onclick="downloadLinuxTarball()">Linux ARM64
+                      (.tar.gz)</button>
+                    <a class="pack-link-btn" href="https://github.com/Nama-ResearchLab/Sema/tree/eee506a"
+                      target="_blank" rel="noopener">v0.2 Portal Snapshot</a>
+                  </div>
+                </div>
+              </article>
+
+              <!-- v0.2.6 (2.5.1) Card (Warm Terracotta: Active Default) -->
+              <article class="ver-card active-theme" id="ver-card-v0.2.5"
+                style="--ver-color:#C2410C; --ver-dark:#9A3412; --ver-soft:#FFF4EC; --ver-border:#FDBA8C; --ver-shadow:rgba(194,65,12,0.26);">
+                <div class="ver-color-ribbon"></div>
+                <div class="ver-card-body">
+                  <div class="ver-card-top">
+                    <span class="ver-badge-chip">v0.2.6 (2.5.1) · Warm Terracotta</span>
+                    <button type="button" class="ver-theme-btn" id="btn-theme-v0.2.5"
+                      onclick="setVersionTheme('v0.2.5')">Active Theme</button>
+                  </div>
+                  <div class="ver-title">Windows &amp; Apple Optimized Clauses</div>
+                  <p class="ver-story">
+                    Sema's latest public release packages the full v2.5 Swahili grammar engine (<em>vitabu vyangu vidogo
+                      haviko hospitalini</em>, <em>watakaojibu</em>, 24/24 dosage guard) into stripped fat-LTO binaries
+                    with portable lexicon auto-discovery and native Windows &amp; Apple macOS installers.
+                  </p>
+                  <ul class="ver-highlights">
+                    <li>Windows x64 pack (.zip) + <code>install.ps1</code> + Studio launcher</li>
+                    <li>Apple Silicon &amp; Intel Universal binary + <code>Sema Studio.app</code></li>
+                    <li>96/96 pure-Rust tests &amp; 500/500 round-trips</li>
+                  </ul>
+                </div>
+                <div class="ver-packs">
+                  <div class="ver-packs-label">v0.2.6 (2.5.1) Download Packs</div>
+                  <div class="ver-packs-row">
+                    <button type="button" class="pack-link-btn" onclick="downloadWindowsZip()">Windows x64
+                      (.zip)</button>
+                    <button type="button" class="pack-link-btn" onclick="downloadMacTarball('universal')">Apple macOS
+                      (.tar.gz)</button>
+                    <button type="button" class="pack-link-btn" onclick="downloadOfflineStudio()">Offline Studio
+                      (.html)</button>
+                    <button type="button" class="pack-link-btn" onclick="downloadWindowsInstaller()">Win
+                      (install.ps1)</button>
+                    <button type="button" class="pack-link-btn" onclick="downloadInstallerScript()">Mac/Linux
+                      (install.sh)</button>
+                    <a class="pack-link-btn" href="https://github.com/Nama-ResearchLab/Sema/releases" target="_blank"
+                      rel="noopener">All Releases</a>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <!-- Clean Multi-Platform Quick Installer -->
+          <div class="installer-box" style="max-width:100%; margin:0 0 28px;">
+            <div class="installer-tabs-header">
+              <div class="installer-os-pills">
+                <button class="os-pill active" id="pill-windows" onclick="switchInstallerOS('windows')">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M3 5.5L10.5 4.4V11.5H3V5.5ZM11.5 4.2L21 2.8V11.5H11.5V4.2ZM3 12.5H10.5V19.6L3 18.5V12.5ZM11.5 12.5H21V21.2L11.5 19.8V12.5Z" />
+                  </svg>
+                  Windows (x64)
+                </button>
+                <button class="os-pill" id="pill-macos" onclick="switchInstallerOS('macos')">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z" />
+                  </svg>
+                  Apple / macOS
+                </button>
+                <button class="os-pill" id="pill-linux" onclick="switchInstallerOS('linux')">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                    <path
+                      d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14h2v2h-2zm0-10h2v8h-2z" />
+                  </svg>
+                  Linux / Raspberry Pi
+                </button>
+                <button class="os-pill" id="pill-studio" onclick="switchInstallerOS('studio')">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="3" width="18" height="18" rx="2" />
+                    <circle cx="8.5" cy="8.5" r="1.5" />
+                    <polyline points="21 15 16 10 5 21" />
+                  </svg>
+                  Offline Studio (No Code)
+                </button>
+                <button class="os-pill" id="pill-cli" onclick="switchInstallerOS('cli')">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <polyline points="4 17 10 11 4 5"></polyline>
+                    <line x1="12" y1="19" x2="20" y2="19"></line>
+                  </svg>
+                  CLI &amp; Cargo
+                </button>
               </div>
-              <div class="ver-title">Safety Locks, Studio &amp; Pi Binary</div>
-              <p class="ver-story">
-                Introduced Fact Guardian to lock dosages and units (<code>500mg</code>, <code>Paracetamol</code>) before translation, double-checked verbs for negation accuracy, and shipped the single-file browser Studio and Linux ARM64 build.
+              <span style="font-size:11px; font-weight:700; color:var(--text-light); text-transform:uppercase;">Quick
+                Install · v0.2.6 (2.5.1)</span>
+            </div>
+
+            <div class="installer-panel active" id="install-windows">
+              <div class="installer-download-row">
+                <div>
+                  <div class="installer-desc-title">Windows 10 &amp; 11 Portable Pack (x64)</div>
+                  <div class="installer-desc-sub">Optimized native <code>sema.exe</code> &amp; <code>sema-gui.exe</code>
+                    (fat-LTO, stripped) bundled with the 19,717-word offline dictionary and double-click
+                    <code>Launch Sema Studio.bat</code>.</div>
+                </div>
+                <button class="btn-installer" onclick="downloadWindowsZip()">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                    <polyline points="7 10 12 15 17 10"></polyline>
+                    <line x1="12" y1="15" x2="12" y2="3"></line>
+                  </svg>
+                  Download Windows (.zip)
+                </button>
+              </div>
+              <div class="terminal-body">
+                <div class="terminal-code">
+                  <span class="prompt">PS&gt;</span>irm https://nama-researchlab.github.io/Sema/downloads/install.ps1 |
+                  iex
+                </div>
+                <button class="btn-copy"
+                  onclick="copyInstallCmd('irm https://nama-researchlab.github.io/Sema/downloads/install.ps1 | iex', 'copy-win-text')">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                  </svg>
+                  <span id="copy-win-text">Copy</span>
+                </button>
+              </div>
+              <div
+                style="margin-top:12px; font-size:12.5px; color:var(--text-muted); display:flex; gap:14px; flex-wrap:wrap; align-items:center;">
+                <span>Or grab <a href="javascript:void(0)" onclick="downloadWindowsInstaller()"
+                    style="color:var(--accent); font-weight:700;">install.ps1</a></span>
+                <span>·</span>
+                <span><a href="javascript:void(0)" onclick="downloadOfflineStudio()"
+                    style="color:var(--accent); font-weight:700;">Offline Studio (.html)</a></span>
+                <span>·</span>
+                <span style="color:var(--text-light);">Double-click <code
+                    style="font-family:'JetBrains Mono',monospace; background:var(--bg-alt); padding:2px 6px; border-radius:4px;">Launch Sema Studio.bat</code>
+                  after unzipping</span>
+              </div>
+            </div>
+
+            <div class="installer-panel" id="install-macos">
+              <div class="installer-download-row">
+                <div>
+                  <div class="installer-desc-title">Apple macOS (M1–M4 Silicon &amp; Intel)</div>
+                  <div class="installer-desc-sub">Downloads the Universal macOS build, strips Gatekeeper quarantine
+                    automatically, installs the offline dictionary, and adds <code>Sema Studio.app</code> to
+                    <code>~/Applications</code>.</div>
+                </div>
+                <button class="btn-installer" onclick="downloadMacTarball('universal')">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                    <polyline points="7 10 12 15 17 10"></polyline>
+                    <line x1="12" y1="15" x2="12" y2="3"></line>
+                  </svg>
+                  Download macOS Universal
+                </button>
+              </div>
+              <div class="terminal-body">
+                <div class="terminal-code">
+                  <span class="prompt">$</span>curl -fsSL https://nama-researchlab.github.io/Sema/install.sh | bash
+                </div>
+                <button class="btn-copy"
+                  onclick="copyInstallCmd('curl -fsSL https://nama-researchlab.github.io/Sema/install.sh | bash', 'copy-mac-text')">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                  </svg>
+                  <span id="copy-mac-text">Copy</span>
+                </button>
+              </div>
+              <div
+                style="margin-top:12px; font-size:12.5px; color:var(--text-muted); display:flex; gap:14px; flex-wrap:wrap; align-items:center;">
+                <span>Arch builds: <a href="javascript:void(0)" onclick="downloadMacTarball('aarch64')"
+                    style="color:var(--accent); font-weight:700;">Apple Silicon (arm64)</a></span>
+                <span>·</span>
+                <span><a href="javascript:void(0)" onclick="downloadMacTarball('x86_64')"
+                    style="color:var(--accent); font-weight:700;">Intel Mac (x86_64)</a></span>
+                <span>·</span>
+                <span><a href="javascript:void(0)" onclick="downloadInstallerScript()"
+                    style="color:var(--accent); font-weight:700;">install.sh</a></span>
+              </div>
+            </div>
+
+            <div class="installer-panel" id="install-linux">
+              <div class="installer-download-row">
+                <div>
+                  <div class="installer-desc-title">Linux &amp; Raspberry Pi Installer</div>
+                  <div class="installer-desc-sub">Installs the native command-line app, desktop entry, and 19,717-word
+                    offline dictionary on Ubuntu, Debian, Fedora, Arch, or ARM boards.</div>
+                </div>
+                <button class="btn-installer" onclick="downloadInstallerScript()">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                    <polyline points="7 10 12 15 17 10"></polyline>
+                    <line x1="12" y1="15" x2="12" y2="3"></line>
+                  </svg>
+                  Download install.sh
+                </button>
+              </div>
+              <div
+                style="margin-top:12px; font-size:12.5px; color:var(--text-muted); display:flex; gap:14px; flex-wrap:wrap; align-items:center;">
+                <span>Or grab directly: <a href="javascript:void(0)" onclick="downloadLinuxTarball('x86_64')"
+                    style="color:var(--accent); font-weight:700;">Linux x86_64 (.tar.gz)</a></span>
+                <span>·</span>
+                <span><a href="javascript:void(0)" onclick="downloadLinuxTarball('aarch64')"
+                    style="color:var(--accent); font-weight:700;">Linux ARM64 Pack (2.0 MB)</a></span>
+                <span>·</span>
+                <span><a href="javascript:void(0)" onclick="downloadSourceZip()"
+                    style="color:var(--accent); font-weight:700;">Source (.zip)</a></span>
+                <span>·</span>
+                <span style="color:var(--text-light);">Run: <code
+                    style="font-family:'JetBrains Mono',monospace; background:var(--bg-alt); padding:2px 6px; border-radius:4px;">bash install.sh</code></span>
+              </div>
+            </div>
+
+            <div class="installer-panel" id="install-studio">
+              <div class="installer-download-row">
+                <div>
+                  <div class="installer-desc-title">Single-File Offline Studio</div>
+                  <div class="installer-desc-sub">Double-click this HTML file in any browser (Windows, macOS, Linux,
+                    ChromeOS) to use the Studio, 3-Hour Course, and audio tools with zero setup.</div>
+                </div>
+                <button class="btn-installer" onclick="downloadOfflineStudio()">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                    <polyline points="7 10 12 15 17 10"></polyline>
+                    <line x1="12" y1="15" x2="12" y2="3"></line>
+                  </svg>
+                  Download Studio (.html)
+                </button>
+              </div>
+            </div>
+
+            <div class="installer-panel" id="install-cli">
+              <div class="installer-desc-title">One-Line Terminal Install (macOS / Linux / Windows)</div>
+              <div class="installer-desc-sub">Fetches the prebuilt v0.2.6 (2.5.1) release pack or compiles natively via
+                Cargo.</div>
+              <div class="terminal-body">
+                <div class="terminal-code">
+                  <span class="prompt">$</span>curl -fsSL https://nama-researchlab.github.io/Sema/install.sh | bash
+                </div>
+                <button class="btn-copy" onclick="copyInstall()">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                  </svg>
+                  <span id="copy-text">Copy</span>
+                </button>
+              </div>
+              <div style="margin-top:10px; font-size:12px; color:var(--text-light);">
+                Windows PowerShell: <code
+                  style="font-family:'JetBrains Mono',monospace; background:var(--bg-alt); padding:2px 6px; border-radius:4px;">irm https://nama-researchlab.github.io/Sema/downloads/install.ps1 | iex</code>
+                &nbsp;·&nbsp;
+                Rust Cargo: <code
+                  style="font-family:'JetBrains Mono',monospace; background:var(--bg-alt); padding:2px 6px; border-radius:4px;">cargo install --git https://github.com/Nama-ResearchLab/Sema.git --tag v0.2.6</code>
+              </div>
+            </div>
+          </div>
+
+          <!-- Plain-English Capabilities & Honest Scope -->
+          <div class="plain-overview-strip">
+            <div class="plain-card">
+              <h3>Full Verbs &amp; Relatives</h3>
+              <p>
+                Builds subjects, tenses, negatives, object infixes, conditionals (<em>-nge-</em>, <em>-sipo-</em>), and
+                relative verbs like <em>watakaojibu</em> ("those who will answer") from clear grammar slots.
               </p>
-              <ul class="ver-highlights">
-                <li>Self-contained double-pass verb verification</li>
-                <li>Clinical term &amp; dosage slot protector (58 tests)</li>
-                <li>Standalone Studio HTML + Raspberry Pi binary</li>
-              </ul>
             </div>
-            <div class="ver-packs">
-              <div class="ver-packs-label">v0.2.0 Download Packs</div>
-              <div class="ver-packs-row">
-                <a class="pack-link-btn" href="https://github.com/Nama-ResearchLab/Sema/archive/032d3fe.zip" target="_blank" rel="noopener">Source Pack (.zip)</a>
-                <button type="button" class="pack-link-btn" onclick="downloadLinuxTarball()">Linux ARM64 (.tar.gz)</button>
-                <a class="pack-link-btn" href="https://github.com/Nama-ResearchLab/Sema/tree/eee506a" target="_blank" rel="noopener">v0.2 Portal Snapshot</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- v0.2.5 Card (Warm Terracotta: Active Default) -->
-          <article class="ver-card active-theme" id="ver-card-v0.2.5" style="--ver-color:#C2410C; --ver-dark:#9A3412; --ver-soft:#FFF4EC; --ver-border:#FDBA8C; --ver-shadow:rgba(194,65,12,0.26);">
-            <div class="ver-color-ribbon"></div>
-            <div class="ver-card-body">
-              <div class="ver-card-top">
-                <span class="ver-badge-chip">v0.2.5 · Warm Terracotta</span>
-                <button type="button" class="ver-theme-btn" id="btn-theme-v0.2.5" onclick="setVersionTheme('v0.2.5')">Active Theme</button>
-              </div>
-              <div class="ver-title">Full Clauses, Relatives &amp; Typo Guard</div>
-              <p class="ver-story">
-                Sema's latest public release expands beyond isolated verbs into natural noun-class phrases (<em>vitabu vyangu vidogo haviko hospitalini</em>), relative verbs (<em>watakaojibu</em>), and 24/24 dosage safety against typos and Swahili number words.
+            <div class="plain-card">
+              <h3>18 Noun Classes &amp; Clauses</h3>
+              <p>
+                Matches possessives, adjectives, locatives, and existence copulas together automatically: turning simple
+                parts into natural Swahili phrases like <em>vitabu vyangu vidogo haviko hospitalini</em>.
               </p>
-              <ul class="ver-highlights">
-                <li>Classes C1–C18 concords, locatives &amp; conditionals</li>
-                <li>24/24 zero-leak clinical &amp; typo protection</li>
-                <li>96/96 pure-Rust tests &amp; 500/500 round-trips</li>
-              </ul>
             </div>
-            <div class="ver-packs">
-              <div class="ver-packs-label">v0.2.5 Download Packs</div>
-              <div class="ver-packs-row">
-                <a class="pack-link-btn" href="https://github.com/Nama-ResearchLab/Sema/archive/refs/tags/v0.2.5.zip" target="_blank" rel="noopener">Release v0.2.5 (.zip)</a>
-                <button type="button" class="pack-link-btn" onclick="downloadOfflineStudio()">Offline Studio (.html)</button>
-                <button type="button" class="pack-link-btn" onclick="downloadInstallerScript()">Installer (install.sh)</button>
-                <a class="pack-link-btn" href="https://github.com/Nama-ResearchLab/Sema/raw/v0.2.5/data/terms.clinical.tsv" target="_blank" rel="noopener">Clinical Terms (.tsv)</a>
-              </div>
+            <div class="plain-card">
+              <h3>Dosage &amp; Typo Shielding</h3>
+              <p>
+                Locks numbers, units, drug brands, and Swahili quantities (<em>mia tano</em>, <em>ibuprufen</em> &rarr;
+                <em>ibuprofen</em>) behind safe tokens so critical clinical details never get rewritten.
+              </p>
             </div>
-          </article>
-        </div>
-      </section>
-
-      <!-- Clean Multi-Platform Quick Installer -->
-      <div class="installer-box" style="max-width:100%; margin:0 0 28px;">
-        <div class="installer-tabs-header">
-          <div class="installer-os-pills">
-            <button class="os-pill active" id="pill-linux" onclick="switchInstallerOS('linux')">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14h2v2h-2zm0-10h2v8h-2z"/></svg>
-              Linux / Raspberry Pi
-            </button>
-            <button class="os-pill" id="pill-studio" onclick="switchInstallerOS('studio')">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
-              Offline Studio (No Code)
-            </button>
-            <button class="os-pill" id="pill-cli" onclick="switchInstallerOS('cli')">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="4 17 10 11 4 5"></polyline><line x1="12" y1="19" x2="20" y2="19"></line></svg>
-              CLI &amp; Cargo
-            </button>
           </div>
-          <span style="font-size:11px; font-weight:700; color:var(--text-light); text-transform:uppercase;">Quick Install · v0.2.5</span>
-        </div>
 
-        <div class="installer-panel active" id="install-linux">
-          <div class="installer-download-row">
-            <div>
-              <div class="installer-desc-title">Linux &amp; Raspberry Pi Installer</div>
-              <div class="installer-desc-sub">Installs the native command-line app and 19,717-word offline dictionary on Ubuntu, Debian, Fedora, Arch, or ARM boards.</div>
+          <div class="plain-note-bar">
+            <div style="font-size:13.5px; color:var(--text-main); max-width:740px; line-height:1.6;">
+              <strong>Honest Scope:</strong> Sema is an open-source research engine built around explicit grammar rules
+              and fixed dictionary tables: it does not guess free-form paragraphs or replace a clinician or fluent
+              Swahili speaker in patient care.
             </div>
-            <button class="btn-installer" onclick="downloadInstallerScript()">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
-              Download install.sh
-            </button>
+            <button class="btn-secondary" onclick="showPage('page-benchmarks')">Read Full Benchmarks</button>
           </div>
-          <div style="margin-top:12px; font-size:12.5px; color:var(--text-muted); display:flex; gap:14px; flex-wrap:wrap; align-items:center;">
-            <span>Or grab directly: <a href="javascript:void(0)" onclick="downloadLinuxTarball()" style="color:var(--accent); font-weight:700;">Linux ARM64 Pack (2.0 MB)</a></span>
-            <span>·</span>
-            <span><a href="javascript:void(0)" onclick="downloadSourceZip()" style="color:var(--accent); font-weight:700;">v0.2.5 Source (.zip)</a></span>
-            <span>·</span>
-            <span style="color:var(--text-light);">Run: <code style="font-family:'JetBrains Mono',monospace; background:var(--bg-alt); padding:2px 6px; border-radius:4px;">bash install.sh</code></span>
-          </div>
-        </div>
-
-        <div class="installer-panel" id="install-studio">
-          <div class="installer-download-row">
-            <div>
-              <div class="installer-desc-title">Single-File Offline Studio</div>
-              <div class="installer-desc-sub">Double-click this HTML file in any browser (Windows, macOS, Linux, ChromeOS) to use the Studio, 3-Hour Course, and audio tools with zero setup.</div>
-            </div>
-            <button class="btn-installer" onclick="downloadOfflineStudio()">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
-              Download Studio (.html)
-            </button>
-          </div>
-        </div>
-
-        <div class="installer-panel" id="install-cli">
-          <div class="installer-desc-title">One-Line Terminal Install</div>
-          <div class="installer-desc-sub">Fetches the installer or builds directly from GitHub via Cargo.</div>
-          <div class="terminal-body">
-            <div class="terminal-code">
-              <span class="prompt">$</span>curl -fsSL https://raw.githubusercontent.com/Nama-ResearchLab/Sema/main/install.sh | bash
-            </div>
-            <button class="btn-copy" onclick="copyInstall()">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
-                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
-              </svg>
-              <span id="copy-text">Copy</span>
-            </button>
-          </div>
-          <div style="margin-top:10px; font-size:12px; color:var(--text-light);">
-            Rust developers: <code style="font-family:'JetBrains Mono',monospace; background:var(--bg-alt); padding:2px 6px; border-radius:4px;">cargo install --git https://github.com/Nama-ResearchLab/Sema.git</code>
-          </div>
-        </div>
-      </div>
-
-      <!-- Plain-English Capabilities & Honest Scope -->
-      <div class="plain-overview-strip">
-        <div class="plain-card">
-          <h3>Full Verbs &amp; Relatives</h3>
-          <p>
-            Builds subjects, tenses, negatives, object infixes, conditionals (<em>-nge-</em>, <em>-sipo-</em>), and relative verbs like <em>watakaojibu</em> ("those who will answer") from clear grammar slots.
-          </p>
-        </div>
-        <div class="plain-card">
-          <h3>18 Noun Classes &amp; Clauses</h3>
-          <p>
-            Matches possessives, adjectives, locatives, and existence copulas together automatically: turning simple parts into natural Swahili phrases like <em>vitabu vyangu vidogo haviko hospitalini</em>.
-          </p>
-        </div>
-        <div class="plain-card">
-          <h3>Dosage &amp; Typo Shielding</h3>
-          <p>
-            Locks numbers, units, drug brands, and Swahili quantities (<em>mia tano</em>, <em>ibuprufen</em> &rarr; <em>ibuprofen</em>) behind safe tokens so critical clinical details never get rewritten.
-          </p>
-        </div>
-      </div>
-
-      <div class="plain-note-bar">
-        <div style="font-size:13.5px; color:var(--text-main); max-width:740px; line-height:1.6;">
-          <strong>Honest Scope:</strong> Sema is an open-source research engine built around explicit grammar rules and fixed dictionary tables: it does not guess free-form paragraphs or replace a clinician or fluent Swahili speaker in patient care.
-        </div>
-        <button class="btn-secondary" onclick="showPage('page-benchmarks')">Read Full Benchmarks</button>
-      </div>
         </div>
       </section>
 
@@ -3547,7 +3955,8 @@
     <div id="page-studio" class="page-view">
       <div class="section-header">
         <h2 id="studio-dynamic-title">Language Studio</h2>
-        <p id="studio-dynamic-sub">Build Swahili words &amp; clauses, listen to pronunciation, and verify dosage protection: tuned to your selected mode.</p>
+        <p id="studio-dynamic-sub">Build Swahili words &amp; clauses, listen to pronunciation, and verify dosage
+          protection: tuned to your selected mode.</p>
       </div>
 
       <!-- Friendly Offline Status Strip -->
@@ -3579,13 +3988,17 @@
             <span class="version-tag" style="background:var(--indigo-light); color:var(--indigo);">Web Audio API</span>
           </div>
           <div class="audio-controls-row">
-            <button class="btn-primary" style="padding:10px 18px; font-size:13px;" onclick="synthesizeAndPlayActiveAudio()">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+            <button class="btn-primary" style="padding:10px 18px; font-size:13px;"
+              onclick="synthesizeAndPlayActiveAudio()">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor">
+                <polygon points="5 3 19 12 5 21 5 3"></polygon>
+              </svg>
               Play Phonemes
             </button>
             <div class="slider-control">
               <span>Pitch:</span>
-              <input type="range" id="audio-pitch-slider" min="80" max="260" value="130" oninput="updatePitchVal(this.value)">
+              <input type="range" id="audio-pitch-slider" min="80" max="260" value="130"
+                oninput="updatePitchVal(this.value)">
               <span id="pitch-val-display" style="font-family:'JetBrains Mono',monospace;">130 Hz</span>
             </div>
             <div class="slider-control">
@@ -3603,9 +4016,12 @@
       <div class="studio-box">
         <!-- Quick Preset Switcher -->
         <div style="margin-bottom:18px;">
-          <div style="font-size:11px; font-weight:800; color:var(--text-light); text-transform:uppercase; margin-bottom:8px;">Studio Production Presets:</div>
+          <div
+            style="font-size:11px; font-weight:800; color:var(--text-light); text-transform:uppercase; margin-bottom:8px;">
+            Studio Production Presets:</div>
           <div class="preset-pills">
-            <button class="preset-pill active" onclick="loadStudioPreset('clinical-malaria')">Malaria dosing note</button>
+            <button class="preset-pill active" onclick="loadStudioPreset('clinical-malaria')">Malaria dosing
+              note</button>
             <button class="preset-pill" onclick="loadStudioPreset('complex-appl')">Long verb: hawatatupikishia</button>
             <button class="preset-pill" onclick="loadStudioPreset('monosyllabic-la')">Short verb: tutakula</button>
             <button class="preset-pill" onclick="loadStudioPreset('pediatric-syrup')">Child syrup dose</button>
@@ -3614,14 +4030,22 @@
         </div>
 
         <div class="subtabs" id="studio-subtabs-bar">
-          <button class="subtab-btn active" id="sub-synth" onclick="switchSubTab('sub-synth', 'view-synth')">Phrase &amp; Verb Builder</button>
-          <button class="subtab-btn" id="sub-clin" onclick="switchSubTab('sub-clin', 'view-clin')">Dosage &amp; Fact Shield</button>
-          <button class="subtab-btn" id="sub-lex" onclick="switchSubTab('sub-lex', 'view-lex')">19k Word Explorer</button>
-          <button class="subtab-btn builder-up" id="sub-compose" onclick="switchSubTab('sub-compose', 'view-compose')">Class &amp; Clause Composer</button>
-          <button class="subtab-btn builder-up" id="sub-builder" onclick="switchSubTab('sub-builder', 'view-builder')">Clinic Directive Safe Check</button>
-          <button class="subtab-btn expert-only" id="sub-analyzer" onclick="switchSubTab('sub-analyzer', 'view-analyzer')">Verb Decompiler</button>
-          <button class="subtab-btn expert-only" id="sub-matrix" onclick="switchSubTab('sub-matrix', 'view-matrix')">18 Noun Classes</button>
-          <button class="subtab-btn expert-only" id="sub-batch" onclick="switchSubTab('sub-batch', 'view-batch')">50-Intent Batch Bench</button>
+          <button class="subtab-btn active" id="sub-synth" onclick="switchSubTab('sub-synth', 'view-synth')">Phrase
+            &amp; Verb Builder</button>
+          <button class="subtab-btn" id="sub-clin" onclick="switchSubTab('sub-clin', 'view-clin')">Dosage &amp; Fact
+            Shield</button>
+          <button class="subtab-btn" id="sub-lex" onclick="switchSubTab('sub-lex', 'view-lex')">19k Word
+            Explorer</button>
+          <button class="subtab-btn builder-up" id="sub-compose"
+            onclick="switchSubTab('sub-compose', 'view-compose')">Class &amp; Clause Composer</button>
+          <button class="subtab-btn builder-up" id="sub-builder"
+            onclick="switchSubTab('sub-builder', 'view-builder')">Clinic Directive Safe Check</button>
+          <button class="subtab-btn expert-only" id="sub-analyzer"
+            onclick="switchSubTab('sub-analyzer', 'view-analyzer')">Verb Decompiler</button>
+          <button class="subtab-btn expert-only" id="sub-matrix" onclick="switchSubTab('sub-matrix', 'view-matrix')">18
+            Noun Classes</button>
+          <button class="subtab-btn expert-only" id="sub-batch"
+            onclick="switchSubTab('sub-batch', 'view-batch')">50-Intent Batch Bench</button>
         </div>
 
         <!-- 1. Verb Synthesizer View -->
@@ -3705,7 +4129,8 @@
               </div>
 
               <div style="display:flex; align-items:center; gap:10px; margin-top:8px;">
-                <input type="checkbox" id="synth-neg" onchange="runSynth()" checked style="width:18px; height:18px; cursor:pointer;">
+                <input type="checkbox" id="synth-neg" onchange="runSynth()" checked
+                  style="width:18px; height:18px; cursor:pointer;">
                 <label for="synth-neg" style="font-size:14px; font-weight:700; color:var(--text-main); cursor:pointer;">
                   Negative Polarity (Engage Negation Consistency Check)
                 </label>
@@ -3721,7 +4146,11 @@
                 <div class="output-display-container">
                   <div class="output-display" id="synth-result">hawatakujibu</div>
                   <button class="btn-audio" onclick="playPronunciation()">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                      stroke-width="2.2">
+                      <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                      <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+                    </svg>
                     Pronounce
                   </button>
                 </div>
@@ -3755,10 +4184,17 @@
               <!-- Interactive Morpheme DAG Visualizer (Full Spec) -->
               <div class="graph-container expert-block expert-only">
                 <div class="graph-title">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line></svg>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <circle cx="18" cy="5" r="3"></circle>
+                    <circle cx="6" cy="12" r="3"></circle>
+                    <circle cx="18" cy="19" r="3"></circle>
+                    <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                    <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+                  </svg>
                   Interactive Morpheme Dependency DAG
                 </div>
-                <div id="graph-nodes" style="display:flex; align-items:center; justify-content:space-between; gap:6px; flex-wrap:wrap;">
+                <div id="graph-nodes"
+                  style="display:flex; align-items:center; justify-content:space-between; gap:6px; flex-wrap:wrap;">
                   <!-- Nodes injected dynamically -->
                 </div>
               </div>
@@ -3766,11 +4202,16 @@
               <!-- Code Export Bar (Full Spec) -->
               <div class="code-export-container expert-block expert-only">
                 <div class="code-export-tabs">
-                  <button class="code-export-tab active" id="code-tab-rust" onclick="switchCodeExport('rust')">Rust Crate</button>
-                  <button class="code-export-tab" id="code-tab-python" onclick="switchCodeExport('python')">Python Binding</button>
-                  <button class="code-export-tab" id="code-tab-ts" onclick="switchCodeExport('ts')">TypeScript / WASM</button>
-                  <button class="code-export-tab" id="code-tab-mcp" onclick="switchCodeExport('mcp')">MCP Tool JSON</button>
-                  <button class="code-export-tab" id="code-tab-cli" onclick="switchCodeExport('cli')">CLI Command</button>
+                  <button class="code-export-tab active" id="code-tab-rust" onclick="switchCodeExport('rust')">Rust
+                    Crate</button>
+                  <button class="code-export-tab" id="code-tab-python" onclick="switchCodeExport('python')">Python
+                    Binding</button>
+                  <button class="code-export-tab" id="code-tab-ts" onclick="switchCodeExport('ts')">TypeScript /
+                    WASM</button>
+                  <button class="code-export-tab" id="code-tab-mcp" onclick="switchCodeExport('mcp')">MCP Tool
+                    JSON</button>
+                  <button class="code-export-tab" id="code-tab-cli" onclick="switchCodeExport('cli')">CLI
+                    Command</button>
                 </div>
                 <div class="code-export-snippet" id="code-export-display"></div>
               </div>
@@ -3792,17 +4233,25 @@
             <button class="preset-pill" onclick="loadAnalyzerPreset('tutakula')">tutakula</button>
           </div>
           <div style="display:flex; gap:12px; margin-bottom:18px;">
-            <input type="text" id="analyzer-input" value="walituona" style="flex:1 1 100%; min-width:0;" oninput="runAnalyzer()">
+            <input type="text" id="analyzer-input" value="walituona" style="flex:1 1 100%; min-width:0;"
+              oninput="runAnalyzer()">
             <button class="btn-primary" style="padding:10px 20px;" onclick="playAnalyzerPronunciation()">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+              </svg>
               <span>Speak</span>
             </button>
           </div>
           <div class="analyzer-card">
-            <div style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--border); padding-bottom:12px;">
+            <div
+              style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--border); padding-bottom:12px;">
               <div>
-                <span style="font-size:11px; font-weight:700; color:var(--text-light); text-transform:uppercase;">English Semantic Skeleton</span>
-                <div id="analyzer-gloss" style="font-size:18px; font-weight:800; color:#090D16; margin-top:4px;">"They saw us"</div>
+                <span
+                  style="font-size:11px; font-weight:700; color:var(--text-light); text-transform:uppercase;">English
+                  Semantic Skeleton</span>
+                <div id="analyzer-gloss" style="font-size:18px; font-weight:800; color:#090D16; margin-top:4px;">"They
+                  saw us"</div>
               </div>
               <span class="version-tag" id="analyzer-verified-tag">Round-trip check: match</span>
             </div>
@@ -3897,7 +4346,11 @@
                     Mpe mtoto vidonge viwili vya Paracetamol 500 mg mara mbili kwa siku kwa siku 3. Usimpe aspirin.
                   </div>
                   <button class="btn-audio" onclick="playBuilderPronunciation()">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                      stroke-width="2.2">
+                      <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                      <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+                    </svg>
                     Speak
                   </button>
                 </div>
@@ -3916,7 +4369,8 @@
         <!-- 4. 18 Noun Class Concordance Matrix View -->
         <div id="view-matrix" class="subtab-view" style="display:none;">
           <p style="font-size:14px; color:var(--text-muted); margin-bottom:16px;">
-            The complete 18 Bantu noun classes with concord prefixes across verbal subjects, objects, and adjectives. Click any class to load into the synthesizer:
+            The complete 18 Bantu noun classes with concord prefixes across verbal subjects, objects, and adjectives.
+            Click any class to load into the synthesizer:
           </p>
           <div class="matrix-grid">
             <div class="matrix-card" onclick="selectNounClass('1SG')">
@@ -3970,7 +4424,9 @@
         <!-- 4b. Concord & Clause Composer View (v0.2.5) -->
         <div id="view-compose" class="subtab-view" style="display:none;">
           <p style="font-size:14px; color:var(--text-muted); margin-bottom:14px;">
-            Interactive <strong>v0.2.5 ConcordEngine &amp; Composer</strong> demo: assemble non-verbal noun-class concords (possessive, adjective, locative copula, and <code>-ni</code> hospital suffixation) with automatic class propagation:
+            Interactive <strong>v0.2.5 ConcordEngine &amp; Composer</strong> demo: assemble non-verbal noun-class
+            concords (possessive, adjective, locative copula, and <code>-ni</code> hospital suffixation) with automatic
+            class propagation:
           </p>
           <div class="studio-row">
             <div class="control-panel">
@@ -4010,8 +4466,10 @@
                 </select>
               </div>
               <div style="display:flex; align-items:center; gap:10px; margin-top:6px;">
-                <input type="checkbox" id="cmp25-neg" onchange="runCompose25()" style="width:18px; height:18px; cursor:pointer;">
-                <label for="cmp25-neg" style="font-size:13px; font-weight:700; cursor:pointer;">Negated locative copula (hayuko / hawako / hakiko)</label>
+                <input type="checkbox" id="cmp25-neg" onchange="runCompose25()"
+                  style="width:18px; height:18px; cursor:pointer;">
+                <label for="cmp25-neg" style="font-size:13px; font-weight:700; cursor:pointer;">Negated locative copula
+                  (hayuko / hawako / hakiko)</label>
               </div>
             </div>
             <div class="output-panel">
@@ -4019,7 +4477,8 @@
                 <span>Composed Swahili Clause</span>
                 <span class="version-tag">Composer::render() · v0.2.5</span>
               </div>
-              <div class="output-display" id="cmp25-out" style="font-size:24px;">mtoto wangu mdogo yuko hospitalini</div>
+              <div class="output-display" id="cmp25-out" style="font-size:24px;">mtoto wangu mdogo yuko hospitalini
+              </div>
               <div class="output-details" id="cmp25-trace" style="margin-top:12px;">
                 Template: {t:child} {poss:@child|1SG} {adj:@child|dogo} {loc_cop:@child|ko} {loc:@hospital}
               </div>
@@ -4030,7 +4489,8 @@
         <!-- 5. Clinical Fact Guardian View -->
         <div id="view-clin" class="subtab-view" style="display:none;">
           <p style="font-size:14px; color:var(--text-muted); margin-bottom:14px;">
-            Test real-time regex entity shielding. Clinical medication dosages, numbers, and contraindications are locked behind opaque tokens:
+            Test real-time regex entity shielding. Clinical medication dosages, numbers, and contraindications are
+            locked behind opaque tokens:
           </p>
           <div style="display:flex; gap:8px; margin-bottom:14px; flex-wrap:wrap;">
             <button class="preset-pill" onclick="loadClinicalPreset('malaria')">Malaria</button>
@@ -4040,7 +4500,8 @@
           <div class="builder-grid">
             <div>
               <label class="control-label">Clinical Input Text</label>
-              <textarea id="clin-input" rows="4" style="width:100%" oninput="runClinical()">Mpe mtoto vidonge viwili vya paracetamol 500 mg mara mbili kwa siku. Usimpe aspirin.</textarea>
+              <textarea id="clin-input" rows="4" style="width:100%"
+                oninput="runClinical()">Mpe mtoto vidonge viwili vya paracetamol 500 mg mara mbili kwa siku. Usimpe aspirin.</textarea>
             </div>
             <div class="output-panel">
               <div class="output-header">
@@ -4063,36 +4524,50 @@
 
         <!-- 6. Distilled Lexicon Inspector View -->
         <div id="view-lex" class="subtab-view" style="display:none;">
-          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:14px;">
+          <div
+            style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:14px;">
             <div class="preset-pills" style="margin:0;">
               <button class="preset-pill active" id="lex-cat-all" onclick="filterLexCategory('all')">All Terms</button>
-              <button class="preset-pill" id="lex-cat-med" onclick="filterLexCategory('medical')">Clinical & Medical</button>
+              <button class="preset-pill" id="lex-cat-med" onclick="filterLexCategory('medical')">Clinical &
+                Medical</button>
               <button class="preset-pill" id="lex-cat-verb" onclick="filterLexCategory('verbs')">Common Verbs</button>
-              <button class="preset-pill" id="lex-cat-anat" onclick="filterLexCategory('anatomy')">Anatomy & Body</button>
-              <button class="preset-pill" id="lex-cat-symp" onclick="filterLexCategory('symptoms')">Symptoms & Signs</button>
+              <button class="preset-pill" id="lex-cat-anat" onclick="filterLexCategory('anatomy')">Anatomy &
+                Body</button>
+              <button class="preset-pill" id="lex-cat-symp" onclick="filterLexCategory('symptoms')">Symptoms &
+                Signs</button>
             </div>
-            <span style="font-size:12px; font-weight:700; color:var(--text-light);">19,717 Distilled Wiktionary Entries</span>
+            <span style="font-size:12px; font-weight:700; color:var(--text-light);">19,717 Distilled Wiktionary
+              Entries</span>
           </div>
-          <input type="text" id="lex-query" placeholder="Type Swahili root or English gloss (e.g. fika, hospitali, maumivu, dawa)..." oninput="runLexSearch()">
-          <div id="lex-results" style="display:grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 16px;"></div>
+          <input type="text" id="lex-query"
+            placeholder="Type Swahili root or English gloss (e.g. fika, hospitali, maumivu, dawa)..."
+            oninput="runLexSearch()">
+          <div id="lex-results" style="display:grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 16px;">
+          </div>
         </div>
 
         <!-- 7. Batch Intent Testbed View -->
         <div id="view-batch" class="subtab-view" style="display:none;">
-          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin-bottom:16px;">
+          <div
+            style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; margin-bottom:16px;">
             <div>
               <div style="font-size:16px; font-weight:800; color:#090D16;">High-Throughput Batch Realization Suite</div>
-              <div style="font-size:13px; color:var(--text-muted);">Execute slot permutations simultaneously to evaluate latency distributions and verify self-consistency.</div>
+              <div style="font-size:13px; color:var(--text-muted);">Execute slot permutations simultaneously to evaluate
+                latency distributions and verify self-consistency.</div>
             </div>
             <div style="display:flex; gap:8px;">
-              <button class="btn-primary" style="padding:10px 18px; font-size:13px;" onclick="runBatchSuite(50)">Run 50 Intent Sweep</button>
-              <button class="btn-secondary" style="padding:10px 18px; font-size:13px;" onclick="downloadBatchJSON()">Export JSON Vectors</button>
+              <button class="btn-primary" style="padding:10px 18px; font-size:13px;" onclick="runBatchSuite(50)">Run 50
+                Intent Sweep</button>
+              <button class="btn-secondary" style="padding:10px 18px; font-size:13px;"
+                onclick="downloadBatchJSON()">Export JSON Vectors</button>
             </div>
           </div>
-          <div id="batch-stats-summary" style="display:flex; gap:16px; margin-bottom:14px; font-family:'JetBrains Mono',monospace; font-size:12px; color:var(--text-muted);">
+          <div id="batch-stats-summary"
+            style="display:flex; gap:16px; margin-bottom:14px; font-family:'JetBrains Mono',monospace; font-size:12px; color:var(--text-muted);">
             <span>Total Evaluated: <strong id="batch-pass-count">0/0</strong></span>
             <span>Avg Sweep Latency: <strong id="batch-sweep-lat">0.00 µs</strong></span>
-            <span>Polarity Flips: <strong id="batch-inv-count" style="color:var(--emerald);">0 (Self-consistency check)</strong></span>
+            <span>Polarity Flips: <strong id="batch-inv-count" style="color:var(--emerald);">0 (Self-consistency
+                check)</strong></span>
           </div>
           <div class="scientific-table-wrap" style="max-height:260px; overflow-y:auto; margin:0;">
             <table class="batch-result-table">
@@ -4107,7 +4582,10 @@
                 </tr>
               </thead>
               <tbody id="batch-table-body">
-                <tr><td colspan="6" style="text-align:center; color:var(--text-light); padding:20px;">Click "Run 50 Intent Sweep" to begin batch microbenchmark...</td></tr>
+                <tr>
+                  <td colspan="6" style="text-align:center; color:var(--text-light); padding:20px;">Click "Run 50 Intent
+                    Sweep" to begin batch microbenchmark...</td>
+                </tr>
               </tbody>
             </table>
           </div>
@@ -4121,23 +4599,32 @@
     <div id="page-course" class="page-view">
       <div class="section-header">
         <h2>Learn Sema: Interactive Academy</h2>
-        <p>A hands-on course on how Swahili verbs are built, how Sema generates them, how its safety checks work, and where it still falls short.</p>
+        <p>A hands-on course on how Swahili verbs are built, how Sema generates them, how its safety checks work, and
+          where it still falls short.</p>
       </div>
 
       <!-- Course Track Switcher -->
       <div class="course-track-selector">
         <button class="track-btn active" id="btn-track-basic" onclick="switchCourseTrack('basic')">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 14 14"></polyline></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polyline points="12 6 12 12 14 14"></polyline>
+          </svg>
           Track 1: Core Foundations (7 Modules · v0.2.5)
         </button>
         <button class="track-btn" id="btn-track-adv" onclick="switchCourseTrack('adv')">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <polygon
+              points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2">
+            </polygon>
+          </svg>
           Track 2: Systems & Safety Master Class (8 Modules · 4 Hours)
         </button>
       </div>
 
       <div class="course-progress-bar-wrap">
-        <span style="font-size:13px; font-weight:700; color:var(--text-main);" id="course-progress-text">Course Progress: 0% (0 of 7 completed)</span>
+        <span style="font-size:13px; font-weight:700; color:var(--text-main);" id="course-progress-text">Course
+          Progress: 0% (0 of 7 completed)</span>
         <div class="progress-track">
           <div class="progress-fill" id="course-progress-fill" style="width:0%;"></div>
         </div>
@@ -4168,10 +4655,14 @@
           <!-- Verified Certificate Section (Locked until 100% completion) -->
           <div id="certificate-guard-wrapper">
             <div class="cert-lock-banner" id="cert-lock-status">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+              </svg>
               <div>
                 <strong>Official Certificate Locked</strong><br>
-                To prevent skimming, you must read all modules, interact with the widgets, and pass every checkpoint quiz with 100% accuracy to unlock your verified certificate.
+                To prevent skimming, you must read all modules, interact with the widgets, and pass every checkpoint
+                quiz with 100% accuracy to unlock your verified certificate.
               </div>
             </div>
 
@@ -4184,7 +4675,8 @@
               </p>
               <div style="display:flex; gap:10px; flex-wrap:wrap; max-width:540px; margin-bottom:16px;">
                 <input type="text" id="cert-name-input" placeholder="Your Full Name" style="flex:1 1 100%;">
-                <button class="btn-primary" style="padding:10px 22px; font-size:13px;" onclick="generateVerifiedCertificate()">
+                <button class="btn-primary" style="padding:10px 22px; font-size:13px;"
+                  onclick="generateVerifiedCertificate()">
                   Generate Certificate
                 </button>
               </div>
@@ -4193,19 +4685,34 @@
             <!-- Pristine Certificate Display (Prints only this block via @media print) -->
             <div class="certificate-container" id="cert-display-card" style="display:none;">
               <div class="cert-seal">
-                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <circle cx="12" cy="8" r="7"></circle>
+                  <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+                </svg>
               </div>
-              <span class="version-tag" style="background:#ECFDF5; color:#059669; font-size:12px; padding:4px 12px;">Official Verified Credential</span>
-              <h3 style="font-size:26px; font-weight:800; color:#090D16; margin:16px 0 6px;" id="cert-track-title">Sema Swahili Verb Specialist</h3>
-              <div style="font-size:12px; color:var(--text-light); text-transform:uppercase; letter-spacing:0.08em;">Nama Research Lab · Certificate of Completion</div>
+              <span class="version-tag"
+                style="background:#ECFDF5; color:#059669; font-size:12px; padding:4px 12px;">Official Verified
+                Credential</span>
+              <h3 style="font-size:26px; font-weight:800; color:#090D16; margin:16px 0 6px;" id="cert-track-title">Sema
+                Swahili Verb Specialist</h3>
+              <div style="font-size:12px; color:var(--text-light); text-transform:uppercase; letter-spacing:0.08em;">
+                Nama Research Lab · Certificate of Completion</div>
               <div style="font-size:14px; color:var(--text-muted); margin:18px 0 6px;">This certifies that</div>
-              <div id="cert-user-name" style="font-size:28px; font-weight:900; color:var(--teal-dark); letter-spacing:-0.02em;">Candidate Name</div>
-              <div style="font-size:14px; color:var(--text-muted); max-width:580px; margin:12px auto; line-height:1.6;" id="cert-text-desc">
-                has successfully completed all evaluation modules and checkpoint quizzes of the Sema Language Engine Academy, demonstrating competency in Bantu Agglutinative Morphology, Rule-Based Slot Realization, and Slotted Fact Protection.
+              <div id="cert-user-name"
+                style="font-size:28px; font-weight:900; color:var(--teal-dark); letter-spacing:-0.02em;">Candidate Name
               </div>
-              <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:14px; border-top:1px solid var(--border); padding-top:18px; margin-top:24px; font-size:12px; color:var(--text-light);">
+              <div style="font-size:14px; color:var(--text-muted); max-width:580px; margin:12px auto; line-height:1.6;"
+                id="cert-text-desc">
+                has successfully completed all evaluation modules and checkpoint quizzes of the Sema Language Engine
+                Academy, demonstrating competency in Bantu Agglutinative Morphology, Rule-Based Slot Realization, and
+                Slotted Fact Protection.
+              </div>
+              <div
+                style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:14px; border-top:1px solid var(--border); padding-top:18px; margin-top:24px; font-size:12px; color:var(--text-light);">
                 <div>Date Issued: <strong id="cert-date" style="color:var(--text-main);">October 30, 2026</strong></div>
-                <div>Verification ID: <strong id="cert-id" style="color:var(--text-main); font-family:'JetBrains Mono',monospace;">SEMA-CERT-2026-9F8A4B</strong></div>
+                <div>Verification ID: <strong id="cert-id"
+                    style="color:var(--text-main); font-family:'JetBrains Mono',monospace;">SEMA-CERT-2026-9F8A4B</strong>
+                </div>
                 <div style="text-align:right;">
                   <div>Assessed by: <strong style="color:var(--teal-dark); font-size:13px;">NamaLabs</strong></div>
                   <div style="font-size:10px; color:var(--teal); font-weight:700;">Open-source research lab</div>
@@ -4213,7 +4720,11 @@
               </div>
               <div class="noprint" style="margin-top:24px; text-align:center;">
                 <button class="btn-primary" style="padding:10px 24px;" onclick="printCertificateOnly()">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <polyline points="6 9 6 2 18 2 18 9"></polyline>
+                    <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+                    <rect x="6" y="14" width="12" height="8"></rect>
+                  </svg>
                   Print or Save Certificate (PDF)
                 </button>
               </div>
@@ -4229,7 +4740,8 @@
     <div id="page-benchmarks" class="page-view">
       <div class="section-header">
         <h2>Evaluation Suites and Empirical Measurements</h2>
-        <p>Evaluated across test suites, gold intent vectors, and latency sweeps on commodity hardware with pure local execution.</p>
+        <p>Evaluated across test suites, gold intent vectors, and latency sweeps on commodity hardware with pure local
+          execution.</p>
       </div>
 
       <!-- Auto-Rolling Metric Counters -->
@@ -4257,22 +4769,28 @@
         <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;">
           <div>
             <span class="version-tag">Interactive Client Proof</span>
-            <h3 style="font-size:22px; font-weight:800; color:#090D16; margin-top:6px;">Client-Side Round-Trip Benchmark</h3>
+            <h3 style="font-size:22px; font-weight:800; color:#090D16; margin-top:6px;">Client-Side Round-Trip Benchmark
+            </h3>
           </div>
           <div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap; width:100%; margin-top:8px;">
-            <select id="bench-iter-select" style="padding:8px 12px; font-size:13px; border-radius:10px; border:1px solid var(--border);">
+            <select id="bench-iter-select"
+              style="padding:8px 12px; font-size:13px; border-radius:10px; border:1px solid var(--border);">
               <option value="5000">5,000 Realizations</option>
               <option value="10000" selected>10,000 Realizations</option>
               <option value="25000">25,000 Realizations</option>
             </select>
             <button class="btn-primary" style="padding:10px 20px; font-size:13px;" onclick="runBrowserBenchmark()">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polygon points="5 3 19 12 5 21 5 3"></polygon>
+              </svg>
               <span>Run Browser Benchmark</span>
             </button>
           </div>
         </div>
         <p style="font-size:14px; color:var(--text-muted); margin-top:10px; line-height:1.6;">
-          Execute client-side Swahili morphological realizations in your browser. This interactive benchmark tests round-trip consistency on random permutations against client-side rules (self-consistency check, not independent correctness validation) with live counter feedback.
+          Execute client-side Swahili morphological realizations in your browser. This interactive benchmark tests
+          round-trip consistency on random permutations against client-side rules (self-consistency check, not
+          independent correctness validation) with live counter feedback.
         </p>
 
         <div class="benchmark-stats-row">
@@ -4301,9 +4819,12 @@
 
       <!-- Table 1: Scientific Latency & Jitter Microbenchmarks with SD -->
       <div class="studio-box">
-        <h3 style="font-size:20px; font-weight:800; margin-bottom:8px;">Table 1: Speed measurements (100,000 runs each)</h3>
+        <h3 style="font-size:20px; font-weight:800; margin-bottom:8px;">Table 1: Speed measurements (100,000 runs each)
+        </h3>
         <p style="color:var(--text-muted); font-size:14px; margin-bottom:16px;">
-          Measured on ARM Cortex-A76 (4 cores at 2.4 GHz, Linux 6.6) and x86_64 workstation cores (3.2 GHz) with performance governor enabled. Measures synthesis of pre-constructed Intent structs only; heap memory is allocated dynamically for result buffers.
+          Measured on ARM Cortex-A76 (4 cores at 2.4 GHz, Linux 6.6) and x86_64 workstation cores (3.2 GHz) with
+          performance governor enabled. Measures synthesis of pre-constructed Intent structs only; heap memory is
+          allocated dynamically for result buffers.
         </p>
         <div class="scientific-table-wrap">
           <table class="scientific-table">
@@ -4392,7 +4913,8 @@
         </div>
 
         <!-- Table 2: Test Suite Coverage and Reliability Matrix -->
-        <h3 style="font-size:20px; font-weight:800; margin:28px 0 8px;">Table 2: Test Suite Coverage and Reliability Matrix</h3>
+        <h3 style="font-size:20px; font-weight:800; margin:28px 0 8px;">Table 2: Test Suite Coverage and Reliability
+          Matrix</h3>
         <p style="color:var(--text-muted); font-size:14px; margin-bottom:16px;">
           Measured verification results across internal benchmark suites and adversarial boundary tests:
         </p>
@@ -4413,7 +4935,8 @@
                 <td>100 intent vectors</td>
                 <td>Surface character match</td>
                 <td><strong>100 / 100 (100.0%)</strong></td>
-                <td>Written by engine author to verify rule coverage; unreviewed by independent native speaker or clinician.</td>
+                <td>Written by engine author to verify rule coverage; unreviewed by independent native speaker or
+                  clinician.</td>
               </tr>
               <tr>
                 <td><strong>Derivational Extension Suite (bench/gold/back_stretch_derivations.json)</strong></td>
@@ -4427,45 +4950,55 @@
                 <td>100 gold intents + synthetic sweeps</td>
                 <td>Negation marker preservation</td>
                 <td><strong style="color:var(--emerald);">0 inversions (0.00%)</strong></td>
-                <td>Internal decompiler check against engine's own forward rules (self-consistency check, not independent validation).</td>
+                <td>Internal decompiler check against engine's own forward rules (self-consistency check, not
+                  independent validation).</td>
               </tr>
               <tr>
                 <td><strong>Fact Guardian Adversarial Boundary Test (v0.2.5)</strong></td>
                 <td>24 boundary cases (8 categories)</td>
                 <td>Unshielded entity leak rate</td>
                 <td><strong style="color:var(--emerald);">0 / 24 leaked (0.0%)</strong></td>
-                <td>All Swahili number words, ranges, decimals, fractions, brands, and misspelled generics shielded and deterministically restored.</td>
+                <td>All Swahili number words, ranges, decimals, fractions, brands, and misspelled generics shielded and
+                  deterministically restored.</td>
               </tr>
               <tr>
                 <td><strong>Pure-Rust Decomposer Round-Trip (tests/v25_morph.rs)</strong></td>
                 <td>500 gold verbs + 28 complex forms</td>
                 <td>Exact surface reconstruction</td>
                 <td><strong style="color:var(--emerald);">500 / 500 (100.0%)</strong></td>
-                <td>Decomposes finite verbs, relatives, conditionals, imperatives, copulas &amp; -na possessives strictly from sw.toml tables.</td>
+                <td>Decomposes finite verbs, relatives, conditionals, imperatives, copulas &amp; -na possessives
+                  strictly from sw.toml tables.</td>
               </tr>
               <tr>
                 <td><strong>Automated Suite Total (cargo test v0.2.5)</strong></td>
                 <td>8 test binaries + doctest</td>
                 <td>Suite pass rate</td>
                 <td><strong style="color:var(--emerald);">96 / 96 passing (100%)</strong></td>
-                <td>Covers library units, grammar extensions, 18-class concord, clause composer, FactGuardian, and gold100 benchmarks.</td>
+                <td>Covers library units, grammar extensions, 18-class concord, clause composer, FactGuardian, and
+                  gold100 benchmarks.</td>
               </tr>
               <tr>
                 <td><strong>Word Realization Latency (Release Build)</strong></td>
                 <td>100,000 iterations</td>
                 <td>Mean per-word assembly time</td>
                 <td><strong>1.06 µs (ARM) / 0.78 µs (3.2 GHz)</strong></td>
-                <td>Measures synthesize() on pre-constructed intent structs; dynamic heap allocation for result buffers.</td>
+                <td>Measures synthesize() on pre-constructed intent structs; dynamic heap allocation for result buffers.
+                </td>
               </tr>
             </tbody>
           </table>
         </div>
 
         <!-- Empirical Methodology Callout -->
-        <div style="background:var(--bg-alt); border-radius:14px; border:1px solid var(--border); padding:20px; margin-top:20px;">
-          <h4 style="font-size:15px; font-weight:800; color:#090D16; margin-bottom:8px;">Empirical Methodology & Experimental Protocol</h4>
+        <div
+          style="background:var(--bg-alt); border-radius:14px; border:1px solid var(--border); padding:20px; margin-top:20px;">
+          <h4 style="font-size:15px; font-weight:800; color:#090D16; margin-bottom:8px;">Empirical Methodology &
+            Experimental Protocol</h4>
           <p style="font-size:13px; color:var(--text-muted); line-height:1.7;">
-            Timing was captured using monotonic hardware timestamp counters (TSC) via <code>rdtsc</code> on x86_64 and <code>cntvct_el0</code> on ARM64. Pinned to an isolated physical core to prevent thread migration. Standard deviation was computed with Bessel's correction: σ = √[ (1/(N-1)) Σ(x_i - μ)² ]. Outlier samples exceeding 3× interquartile range (IQR) were analyzed for OS scheduler interrupts and reported in P99.9 columns.
+            Timing was captured using monotonic hardware timestamp counters (TSC) via <code>rdtsc</code> on x86_64 and
+            <code>cntvct_el0</code> on ARM64. Pinned to an isolated physical core to prevent thread migration. Standard
+            deviation was computed with Bessel's correction: σ = √[ (1/(N-1)) Σ(x_i - μ)² ]. Outlier samples exceeding
+            3× interquartile range (IQR) were analyzed for OS scheduler interrupts and reported in P99.9 columns.
           </p>
         </div>
       </div>
@@ -4477,13 +5010,15 @@
     <div id="page-mcp" class="page-view">
       <div class="section-header">
         <h2>Model Context Protocol (MCP) Server</h2>
-        <p>Integrate Sema directly into local agent environments and desktop tool hosts over standard input/output (stdio).</p>
+        <p>Integrate Sema directly into local agent environments and desktop tool hosts over standard input/output
+          (stdio).</p>
       </div>
 
       <div class="studio-box" style="max-width: 880px; margin: 0 auto;">
         <h3 style="font-size: 20px; font-weight: 800; margin-bottom: 12px;">Local Desktop Agent Configuration</h3>
         <p style="color: var(--text-muted); font-size: 14px; margin-bottom: 20px; line-height: 1.6;">
-          Add Sema as an offline Model Context Protocol (MCP) tool provider by updating your agent tools configuration file (for example, agent_tools_config.json):
+          Add Sema as an offline Model Context Protocol (MCP) tool provider by updating your agent tools configuration
+          file (for example, agent_tools_config.json):
         </p>
 
         <div class="terminal-body" style="border-radius:14px; margin-bottom:28px;">
@@ -4499,11 +5034,16 @@
 
         <h3 style="font-size: 20px; font-weight: 800; margin-bottom: 12px;">Available Agent Tools (v0.2.5)</h3>
         <ul style="color: var(--text-muted); font-size: 14px; line-height: 1.8; padding-left: 20px;">
-          <li><strong>sema_synth:</strong> Synthesize Swahili verbs including relative infixes (-taka-) and negative conditionals (-sipo-).</li>
-          <li><strong>sema_concord &amp; sema_compose:</strong> Render 18-class adjectives, numerals, copulas, locatives, and multi-slot clauses.</li>
-          <li><strong>sema_morph &amp; sema_roundtrip:</strong> Pure-Rust affix decomposition with exact round-trip invariant verification.</li>
-          <li><strong>sema_protect / sema_restore:</strong> Zero-leak (0/24) shielding for dosages, Swahili numbers, brands, and misspelled drugs.</li>
-          <li><strong>sema_lexicon:</strong> Query 19,717 distilled lemmas, parts of speech, and English glosses offline.</li>
+          <li><strong>sema_synth:</strong> Synthesize Swahili verbs including relative infixes (-taka-) and negative
+            conditionals (-sipo-).</li>
+          <li><strong>sema_concord &amp; sema_compose:</strong> Render 18-class adjectives, numerals, copulas,
+            locatives, and multi-slot clauses.</li>
+          <li><strong>sema_morph &amp; sema_roundtrip:</strong> Pure-Rust affix decomposition with exact round-trip
+            invariant verification.</li>
+          <li><strong>sema_protect / sema_restore:</strong> Zero-leak (0/24) shielding for dosages, Swahili numbers,
+            brands, and misspelled drugs.</li>
+          <li><strong>sema_lexicon:</strong> Query 19,717 distilled lemmas, parts of speech, and English glosses
+            offline.</li>
         </ul>
       </div>
     </div>
@@ -4511,10 +5051,10 @@
     <!-- Clean Footer -->
     <footer>
       <div>
-        <strong>Sema v0.2.5</strong> · Developed by <strong>Nama Research Lab</strong>.
+        <strong>Sema v0.2.6 (2.5.1)</strong> · Developed by <strong>Nama Research Lab</strong>.
       </div>
       <div class="footer-links">
-        <a href="https://github.com/Nama-ResearchLab/Sema/blob/main/LICENSE">Code: MIT</a>
+        <a href="https://github.com/Nama-ResearchLab/Sema/blob/main/LICENSE">Code: Apache-2.0</a>
         <a href="https://github.com/Nama-ResearchLab/Sema/blob/main/DATA-LICENSE">Data: CC BY-SA 4.0</a>
         <a href="https://github.com/Nama-ResearchLab/Sema">GitHub Repository</a>
       </div>
@@ -4658,7 +5198,7 @@
       rollCounter("roll-bm-gold", 100, 1000, 0, "/100");
       rollCounter("roll-bm-lat", 0.78, 1200, 2, " µs");
       rollCounter("roll-bm-lex", 19717, 1400, 0, "");
-      
+
       const invEl = document.getElementById("roll-bm-inv");
       if (invEl) {
         const startTime = performance.now();
@@ -4738,7 +5278,48 @@
       }
     }
 
-    function downloadLinuxTarball() {
+    function downloadWindowsZip() {
+      const file = 'sema-v0.2.6-windows-x86_64.zip';
+      const a = document.createElement('a');
+      a.href = 'downloads/' + file;
+      a.download = file;
+      a.target = '_blank';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      showDownloadToast("Downloaded <strong>" + file + "</strong>. Unzip and double-click <code>Launch Sema Studio.bat</code>!");
+    }
+
+    function downloadWindowsInstaller() {
+      try {
+        const a = document.createElement('a');
+        a.href = 'downloads/install.ps1';
+        a.download = 'install.ps1';
+        a.target = '_blank';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        showDownloadToast("Downloaded <strong>install.ps1</strong>. Run in PowerShell: <code>.\\install.ps1</code>");
+      } catch (e) {
+        window.location.href = 'https://raw.githubusercontent.com/Nama-ResearchLab/Sema/main/install.ps1';
+      }
+    }
+
+    function downloadMacTarball(arch) {
+      const variant = arch === 'aarch64' ? 'macos-aarch64' : (arch === 'x86_64' ? 'macos-x86_64' : 'macos-universal');
+      const file = `sema-v0.2.6-${variant}.tar.gz`;
+      const relUrl = `https://github.com/Nama-ResearchLab/Sema/releases/download/v0.2.6/${file}`;
+      window.open(relUrl, '_blank');
+      showDownloadToast(`Opening <strong>${file}</strong> (macOS release). Or run <code>curl -fsSL https://nama-researchlab.github.io/Sema/install.sh | bash</code>`);
+    }
+
+    function downloadLinuxTarball(arch) {
+      if (arch === 'x86_64') {
+        const file = 'sema-v0.2.6-linux-x86_64.tar.gz';
+        window.open(`https://github.com/Nama-ResearchLab/Sema/releases/download/v0.2.6/${file}`, '_blank');
+        showDownloadToast(`Opening <strong>${file}</strong>...`);
+        return;
+      }
       const a = document.createElement('a');
       a.href = 'downloads/sema-linux-aarch64.tar.gz';
       a.download = 'sema-linux-aarch64.tar.gz';
@@ -4750,13 +5331,19 @@
     }
 
     function downloadSourceZip() {
-      window.open('https://github.com/Nama-ResearchLab/Sema/archive/refs/tags/v0.2.5.zip', '_blank');
-      showDownloadToast("Downloading Sema v0.2.5 source archive...");
+      window.open('https://github.com/Nama-ResearchLab/Sema/archive/refs/tags/v0.2.6.zip', '_blank');
+      showDownloadToast("Downloading Sema v0.2.6 (2.5.1) source archive...");
     }
 
     function triggerDownload(fileName) {
       if (!fileName || fileName.endsWith('.sh') || fileName === 'install.sh') {
         downloadInstallerScript();
+      } else if (fileName.endsWith('.ps1')) {
+        downloadWindowsInstaller();
+      } else if (fileName.includes('windows')) {
+        downloadWindowsZip();
+      } else if (fileName.includes('macos')) {
+        downloadMacTarball('universal');
       } else if (fileName.includes('studio') || fileName.endsWith('.html')) {
         downloadOfflineStudio();
       } else if (fileName.endsWith('.tar.gz') || fileName.endsWith('.deb') || fileName.includes('linux')) {
@@ -4775,13 +5362,18 @@
       }
     }
 
-    function copyInstall() {
-      const cmd = "curl -fsSL https://raw.githubusercontent.com/Nama-ResearchLab/Sema/main/install.sh | bash";
+    function copyInstallCmd(cmd, labelId) {
       navigator.clipboard.writeText(cmd).then(() => {
-        const text = document.getElementById("copy-text");
-        text.innerText = "Copied!";
-        setTimeout(() => text.innerText = "Copy", 2000);
+        const text = document.getElementById(labelId || "copy-text");
+        if (text) {
+          text.innerText = "Copied!";
+          setTimeout(() => text.innerText = "Copy", 2000);
+        }
       });
+    }
+
+    function copyInstall() {
+      copyInstallCmd("curl -fsSL https://nama-researchlab.github.io/Sema/install.sh | bash", "copy-text");
     }
 
     // ===================================================================
@@ -4910,7 +5502,7 @@
       }
       const surface = sPrefix + tMarker + relSuffix + oMarker + finalRoot;
       document.getElementById("synth-result").innerText = surface;
-      document.getElementById("synth-trace").innerHTML = 
+      document.getElementById("synth-trace").innerHTML =
         `[Polarity: ${neg ? "Negative" : "Positive"}]<br>` +
         `[Subject Concord: ${subj} (${sPrefix})]<br>` +
         `[Tense Marker: ${tense} (${tMarker})]<br>` +
@@ -5050,7 +5642,7 @@
 
       const full = `${pStr} ${dStr} vya ${mStr} ${fStr}.${wStr}`;
       document.getElementById("bld-result").innerText = full;
-      document.getElementById("bld-trace").innerHTML = 
+      document.getElementById("bld-trace").innerHTML =
         `[Patient Target: ${patient}]<br>[Medication: ${mStr} (Shielded)]<br>[Dosage: ${dStr} (Class 8 Concord Verified)]<br>[Schedule: ${fStr}]<br>Status: Realization complete`;
     }
 
@@ -5594,6 +6186,7 @@
       }
     };
 
+    // If it  helps, yeah I do read these and I also did the course, trust me worth it.
     // Advanced 4-Hour Deep Curriculum (8 Extensive Modules · Updated for v0.2.5)
     const advLessons = {
       1: {
@@ -6204,9 +6797,9 @@ Shielded: "Mpe mtoto [#T1] vya [#T2] [#N1] [#N2] [#S1]"</pre>
             ${isAlreadyPassed ? `Module ${num} Passed! Review Checkpoint Quiz?` : `Finished Studying Module ${num}?`}
           </h4>
           <p style="font-size:13px; color:var(--text-muted); max-width:540px; margin:0 auto 16px; line-height:1.5;">
-            ${isAlreadyPassed 
-              ? `You have already demonstrated 100% mastery on this module. You can review the questions or continue through the track.` 
-              : `Verify your understanding with the 3-question evaluation. 100% accuracy is required to unlock subsequent modules. Once started, answers cannot be undone.`}
+            ${isAlreadyPassed
+          ? `You have already demonstrated 100% mastery on this module. You can review the questions or continue through the track.`
+          : `Verify your understanding with the 3-question evaluation. 100% accuracy is required to unlock subsequent modules. Once started, answers cannot be undone.`}
           </p>
           <button class="btn-primary" style="padding:11px 26px; font-size:14px; font-weight:700; cursor:pointer;" onclick="startCheckpointQuiz(${num})">
             <span>${isAlreadyPassed ? 'Review Module Checkpoint Quiz' : `Take Module ${num} Checkpoint Quiz`}</span>
@@ -6546,7 +7139,7 @@ Shielded: "Mpe mtoto [#T1] vya [#T2] [#N1] [#N2] [#S1]"</pre>
       if (surfaceEl) surfaceEl.innerText = surfaceWord;
 
       const subjGloss = subjOpt.getAttribute("data-label") || "they";
-      const tenseGloss = isNeg 
+      const tenseGloss = isNeg
         ? (tenseVal === "ta" ? "will not" : (tenseVal === "li" ? "did not" : (tenseVal === "me" ? "have not" : "do not")))
         : (tenseVal === "ta" ? "will" : (tenseVal === "li" ? "did" : (tenseVal === "me" ? "have" : "is/are")));
       const objGloss = objVal ? (objOpt.getAttribute("data-label") || "") : "";
@@ -6911,22 +7504,22 @@ Shielded: "Mpe mtoto [#T1] vya [#T2] [#N1] [#N2] [#S1]"</pre>
 
       if (ext === "appl") {
         extSuffix = isMid ? "ea" : "ia";
-        harmonyRuleText = isMid 
+        harmonyRuleText = isMid
           ? `Mid Vowel /${vowel}/: Extension vowel lowers to -ea (Vowel Height Harmony)`
           : `High/Low Vowel /${vowel}/: Extension surfaces as high vowel -ia`;
       } else if (ext === "caus") {
         extSuffix = isMid ? "esha" : "isha";
-        harmonyRuleText = isMid 
+        harmonyRuleText = isMid
           ? `Mid Vowel /${vowel}/: Causative suffix lowers to -esha`
           : `High/Low Vowel /${vowel}/: Causative suffix surfaces as -isha`;
       } else if (ext === "stat") {
         extSuffix = isMid ? "eka" : "ika";
-        harmonyRuleText = isMid 
+        harmonyRuleText = isMid
           ? `Mid Vowel /${vowel}/: Stative suffix lowers to -eka`
           : `High/Low Vowel /${vowel}/: Stative suffix surfaces as -ika`;
       } else if (ext === "pass") {
         extSuffix = isMid ? "ewa" : "iwa";
-        harmonyRuleText = isMid 
+        harmonyRuleText = isMid
           ? `Mid Vowel /${vowel}/: Passive suffix lowers to -ewa`
           : `High/Low Vowel /${vowel}/: Passive suffix surfaces as -iwa`;
       } else {
@@ -6987,10 +7580,10 @@ Shielded: "Mpe mtoto [#T1] vya [#T2] [#N1] [#N2] [#S1]"</pre>
       const lemma = parseInt(lemmaEl.value, 10);
 
       const u64Val = (pol & 0x1) |
-                     ((subj & 0xF) << 1) |
-                     ((tam & 0xF) << 5) |
-                     ((obj & 0x1F) << 9) |
-                     ((lemma & 0xFFFF) << 14);
+        ((subj & 0xF) << 1) |
+        ((tam & 0xF) << 5) |
+        ((obj & 0x1F) << 9) |
+        ((lemma & 0xFFFF) << 14);
 
       let binStr = "";
       for (let i = 63; i >= 0; i--) {
@@ -7515,7 +8108,7 @@ Shielded: "Mpe mtoto [#T1] vya [#T2] [#N1] [#N2] [#S1]"</pre>
       rollCounter("bm-lat", parseFloat(meanLatency), 800, 2, " µs");
       rollCounter("bm-time", parseFloat(totalTime.toFixed(1)), 800, 1, " ms");
 
-      log.innerText = 
+      log.innerText =
         `Benchmark Complete! Executed ${count.toLocaleString()} realizations.\n` +
         `Total Elapsed: ${totalTime.toFixed(2)} ms | Mean Latency: ${meanLatency} microseconds/word\n` +
         `Peak Throughput: ${opsPerSec.toLocaleString()} ops/second\n` +
@@ -7620,7 +8213,11 @@ Shielded: "Mpe mtoto [#T1] vya [#T2] [#N1] [#N2] [#S1]"</pre>
 
       // Auto-detect client environment for installer selector
       const userAgent = window.navigator.userAgent.toLowerCase();
-      if (userAgent.indexOf("linux") !== -1) switchInstallerOS('linux');
+      const isMobile = /iphone|ipad|ipod|android/.test(userAgent);
+      if (isMobile) switchInstallerOS('studio');
+      else if (userAgent.indexOf("win") !== -1) switchInstallerOS('windows');
+      else if (userAgent.indexOf("mac") !== -1) switchInstallerOS('macos');
+      else if (userAgent.indexOf("linux") !== -1) switchInstallerOS('linux');
       else switchInstallerOS('studio');
 
       // Hash routing
@@ -7644,7 +8241,7 @@ Shielded: "Mpe mtoto [#T1] vya [#T2] [#N1] [#N2] [#S1]"</pre>
     const SEMA_VERSION_THEMES = {
       "v0.1.0": { label: "v0.1.0 · Indigo", banner: "Archival Preview · v0.1.0 Indigo (First Offline Roots)", gallery: "Palette: v0.1.0 Archival Indigo" },
       "v0.2.0": { label: "v0.2.0 · Teal", banner: "Release Preview · v0.2.0 Lagoon Teal (Dosage Guard & Studio)", gallery: "Palette: v0.2.0 Lagoon Teal" },
-      "v0.2.5": { label: "v0.2.5 · Terracotta", banner: "Offline Swahili Language Companion · Release v0.2.5", gallery: "Palette: v0.2.5 Terracotta" }
+      "v0.2.5": { label: "v0.2.6 (2.5.1) · Terracotta", banner: "Offline Swahili Language Companion · Release v0.2.6 (2.5.1)", gallery: "Palette: v0.2.6 (2.5.1) Terracotta" }
     };
 
     function setVersionTheme(ver, silent) {
@@ -7667,7 +8264,7 @@ Shielded: "Mpe mtoto [#T1] vya [#T2] [#N1] [#N2] [#S1]"</pre>
         if (btn) btn.innerText = id === ver ? "Active Theme" : "Preview Color";
       });
 
-      try { localStorage.setItem("sema_version_theme", ver); } catch (_) {}
+      try { localStorage.setItem("sema_version_theme", ver); } catch (_) { }
       if (!silent && typeof showDownloadToast === "function") {
         showDownloadToast(`Switched theme to <strong>${meta.label}</strong>`);
       }
@@ -7775,7 +8372,7 @@ Shielded: "Mpe mtoto [#T1] vya [#T2] [#N1] [#N2] [#S1]"</pre>
     }
 
     function skipOnboarding() {
-      try { localStorage.setItem("sema_onboard_done", "1"); } catch (_) {}
+      try { localStorage.setItem("sema_onboard_done", "1"); } catch (_) { }
       const bd = document.getElementById("sema-onboard-backdrop");
       if (bd) bd.classList.remove("open");
       applyAudienceProfile(onboardChoices.role || "learner", onboardChoices.depth || "simple");
@@ -7828,7 +8425,7 @@ Shielded: "Mpe mtoto [#T1] vya [#T2] [#N1] [#N2] [#S1]"</pre>
           localStorage.setItem("sema_onboard_done", "1");
           localStorage.setItem("sema_role", onboardChoices.role);
           localStorage.setItem("sema_depth", onboardChoices.depth);
-        } catch (_) {}
+        } catch (_) { }
         document.getElementById("sema-onboard-backdrop").classList.remove("open");
         applyAudienceProfile(onboardChoices.role, onboardChoices.depth);
         if (onboardChoices.start === "studio") {
@@ -7851,7 +8448,7 @@ Shielded: "Mpe mtoto [#T1] vya [#T2] [#N1] [#N2] [#S1]"</pre>
       try {
         localStorage.setItem("sema_depth", depth);
         localStorage.setItem("sema_role", role);
-      } catch (_) {}
+      } catch (_) { }
       applyAudienceProfile(role, depth);
       if (typeof showDownloadToast === "function") {
         const names = { simple: "Simple & Human", balanced: "Practical Builder", expert: "Full Spec" };
@@ -8073,15 +8670,15 @@ Shielded: "Mpe mtoto [#T1] vya [#T2] [#N1] [#N2] [#S1]"</pre>
           <path d="M 390 46 L 425 46" class="flow-conduit-bg"/><path d="M 390 46 L 425 46" class="flow-conduit-pulse"/>
           <path d="M 595 46 L 630 46" class="flow-conduit-bg"/><path d="M 595 46 L 630 46" class="flow-conduit-pulse"/>
           ${steps.map((label, i) => {
-            const x = 10 + i * 205;
-            return `
+        const x = 10 + i * 205;
+        return `
               <g>
                 <rect x="${x}" y="12" width="175" height="68" rx="14" fill="#FFFFFF" stroke="${i === steps.length - 1 ? 'var(--accent)' : 'var(--border-strong)'}" stroke-width="1.5"/>
                 <text x="${x + 14}" y="34" font-size="10" font-weight="800" fill="var(--accent-dark)">STEP 0${i + 1}</text>
                 <text x="${x + 14}" y="56" font-size="13" font-weight="800" fill="var(--text-main)">${label}</text>
               </g>
             `;
-          }).join("")}
+      }).join("")}
         </svg>
       `;
     }
@@ -8103,7 +8700,7 @@ Shielded: "Mpe mtoto [#T1] vya [#T2] [#N1] [#N2] [#S1]"</pre>
             updatePresenceDisplay(onboardChoices.role || "learner", onboardChoices.depth || "simple", true);
           };
           window.addEventListener("beforeunload", () => {
-            try { semaChannel.postMessage({ id: myTabId, bye: true }); } catch (_) {}
+            try { semaChannel.postMessage({ id: myTabId, bye: true }); } catch (_) { }
           });
           setInterval(() => {
             const now = Date.now();
@@ -8113,14 +8710,14 @@ Shielded: "Mpe mtoto [#T1] vya [#T2] [#N1] [#N2] [#S1]"</pre>
             broadcastMyPresence();
           }, 4000);
         }
-      } catch (_) {}
+      } catch (_) { }
     }
 
     function broadcastMyPresence() {
       if (!semaChannel) return;
       try {
         semaChannel.postMessage({ id: myTabId, role: onboardChoices.role || "learner", ts: Date.now() });
-      } catch (_) {}
+      } catch (_) { }
     }
 
     function updatePresenceDisplay(role, depth, skipBroadcast) {
@@ -8325,7 +8922,7 @@ Shielded: "Mpe mtoto [#T1] vya [#T2] [#N1] [#N2] [#S1]"</pre>
             const z = posArr[p * 3 + 2];
             const radial = Math.sqrt((x - mouseX * 12) ** 2 + (z - mouseY * 8) ** 2);
             const crossRipple = Math.sin(x * 0.35 - t * 1.4) * Math.cos(z * 0.35 + t * 1.1) * rippleAmp
-                              + Math.sin(radial * 0.65 - t * 2.6) * 0.16 * (1 + scrollImpulse);
+              + Math.sin(radial * 0.65 - t * 2.6) * 0.16 * (1 + scrollImpulse);
             posArr[p * 3 + 1] = baseHeights[p] + crossRipple;
 
             // Prismatic accent reverb highlights on crest peaks
@@ -8355,7 +8952,7 @@ Shielded: "Mpe mtoto [#T1] vya [#T2] [#N1] [#N2] [#S1]"</pre>
       try {
         visits = parseInt(localStorage.getItem("sema_total_visits") || "0", 10) + 1;
         localStorage.setItem("sema_total_visits", String(visits));
-      } catch (_) {}
+      } catch (_) { }
       const el = document.getElementById("total-visits-count");
       if (el) el.innerText = visits.toLocaleString();
     }
@@ -8386,4 +8983,5 @@ Shielded: "Mpe mtoto [#T1] vya [#T2] [#N1] [#N2] [#S1]"</pre>
     if (document.getElementById("cmp25-noun")) runCompose25();
   </script>
 </body>
+
 </html>

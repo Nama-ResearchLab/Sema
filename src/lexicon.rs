@@ -4,7 +4,7 @@ use crate::affix::AffixTable;
 use serde::{Deserialize, Serialize};
 use std::collections::HashMap;
 use std::io::BufRead;
-use std::path::Path;
+use std::path::{Path, PathBuf};
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct LexEntry {
@@ -134,13 +134,20 @@ impl Lexicon {
 
     pub fn load_with_affix(path: impl AsRef<Path>, affix: AffixTable) -> std::io::Result<Self> {
         let f = std::fs::File::open(path)?;
-        let r = std::io::BufReader::new(f);
+        let mut r = std::io::BufReader::with_capacity(64 * 1024, f);
         let mut lex = Self {
+            entries: HashMap::with_capacity(20_000),
+            verbs: HashMap::with_capacity(4_000),
+            form_index: HashMap::with_capacity(32_000),
             affix,
-            ..Default::default()
+            count: 0,
         };
-        for line in r.lines() {
-            let line = line?;
+        let mut line = String::with_capacity(512);
+        loop {
+            line.clear();
+            if r.read_line(&mut line)? == 0 {
+                break;
+            }
             if line.trim().is_empty() {
                 continue;
             }
@@ -171,7 +178,7 @@ impl Lexicon {
             }
         }
         lex.count = lex.entries.len();
-        let mut form_index: HashMap<String, Vec<String>> = HashMap::new();
+        let mut form_index: HashMap<String, Vec<String>> = HashMap::with_capacity(lex.count);
         for e in lex.entries.values() {
             for form in &e.f {
                 let bucket = form_index.entry(form.clone()).or_default();
@@ -182,6 +189,75 @@ impl Lexicon {
         }
         lex.form_index = form_index;
         Ok(lex)
+    }
+
+    /// Resolve a data file path across working dir, executable dir (portable zips),
+    /// macOS .app bundle Resources, Unix share dirs, and OS user data folders.
+    pub fn resolve_data_file(rel: &str) -> PathBuf {
+        let direct = PathBuf::from(rel);
+        if direct.is_file() {
+            return direct;
+        }
+        let file_name = Path::new(rel)
+            .file_name()
+            .and_then(|n| n.to_str())
+            .unwrap_or(rel);
+
+        if let Ok(dir) = std::env::var("SEMA_DATA_DIR") {
+            let p = PathBuf::from(&dir).join(file_name);
+            if p.is_file() {
+                return p;
+            }
+            let p_sub = PathBuf::from(dir).join(rel);
+            if p_sub.is_file() {
+                return p_sub;
+            }
+        }
+
+        if let Ok(exe) = std::env::current_exe() {
+            if let Some(exe_dir) = exe.parent() {
+                let candidates = [
+                    exe_dir.join("data").join(file_name),
+                    exe_dir.join(file_name),
+                    exe_dir.join("..").join("Resources").join("data").join(file_name),
+                    exe_dir.join("..").join("share").join("sema").join("data").join(file_name),
+                    exe_dir.join("..").join("data").join(file_name),
+                ];
+                for c in candidates {
+                    if c.is_file() {
+                        return c;
+                    }
+                }
+            }
+        }
+
+        if let Ok(local_app) = std::env::var("LOCALAPPDATA") {
+            let p = PathBuf::from(local_app).join("Sema").join("data").join(file_name);
+            if p.is_file() {
+                return p;
+            }
+        }
+        if let Ok(xdg) = std::env::var("XDG_DATA_HOME") {
+            let p = PathBuf::from(xdg).join("sema").join("data").join(file_name);
+            if p.is_file() {
+                return p;
+            }
+        }
+        if let Ok(home) = std::env::var("HOME").or_else(|_| std::env::var("USERPROFILE")) {
+            let home_p = PathBuf::from(home);
+            let candidates = [
+                home_p.join("Library").join("Application Support").join("Sema").join("data").join(file_name),
+                home_p.join(".local").join("share").join("sema").join("data").join(file_name),
+                home_p.join(".sema").join("data").join(file_name),
+            ];
+            for c in candidates {
+                if c.is_file() {
+                    return c;
+                }
+            }
+        }
+
+        direct
     }
 
     pub fn len(&self) -> usize {

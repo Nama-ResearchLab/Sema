@@ -1,0 +1,135 @@
+name: Release Binaries (Windows, Apple macOS, Linux)
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Release tag to build and attach assets to (e.g. v0.2.6)'
+        required: false
+        default: 'v0.2.6'
+
+permissions:
+  contents: write
+
+jobs:
+  verify:
+    name: Verify Test Suite
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - run: cargo test
+      - run: cargo run --release --example acceptance
+
+  build-windows:
+    name: Windows x86_64
+    needs: verify
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: x86_64-pc-windows-msvc
+      - name: Build optimized Windows release binaries
+        run: cargo build --release --locked --bins --target x86_64-pc-windows-msvc
+      - name: Package Windows release zip
+        shell: pwsh
+        run: |
+          $tag = if ("${{ github.event.inputs.tag }}" -ne "") { "${{ github.event.inputs.tag }}" } else { "${{ github.ref_name }}" }
+          if (-not $tag.StartsWith("v")) { $tag = "v0.2.6" }
+          python tools/package_release.py --platform windows-x86_64 --version $tag --bin-dir target/x86_64-pc-windows-msvc/release --out-dir dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dist-windows
+          path: dist/*
+
+  build-macos:
+    name: Apple macOS (Silicon, Intel, Universal)
+    needs: verify
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-apple-darwin,x86_64-apple-darwin
+      - name: Build Apple Silicon (aarch64) & Intel (x86_64) binaries
+        run: |
+          cargo build --release --locked --bins --target aarch64-apple-darwin
+          cargo build --release --locked --bins --target x86_64-apple-darwin
+      - name: Build Universal (lipo) & package all 3 macOS archives
+        run: |
+          TAG="${{ github.event.inputs.tag }}"
+          if [ -z "$TAG" ]; then TAG="${{ github.ref_name }}"; fi
+          case "$TAG" in v*) ;; *) TAG="v0.2.6" ;; esac
+
+          mkdir -p target/universal-apple-darwin/release
+          for bin in sema sema-gui sema_cc sema-distill; do
+            lipo -create \
+              "target/aarch64-apple-darwin/release/$bin" \
+              "target/x86_64-apple-darwin/release/$bin" \
+              -output "target/universal-apple-darwin/release/$bin"
+            chmod +x "target/universal-apple-darwin/release/$bin"
+          done
+
+          python3 tools/package_release.py --platform macos-aarch64 --version "$TAG" --bin-dir target/aarch64-apple-darwin/release --out-dir dist
+          python3 tools/package_release.py --platform macos-x86_64 --version "$TAG" --bin-dir target/x86_64-apple-darwin/release --out-dir dist
+          python3 tools/package_release.py --platform macos-universal --version "$TAG" --bin-dir target/universal-apple-darwin/release --out-dir dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dist-macos
+          path: dist/*
+
+  build-linux:
+    name: Linux (x86_64 & aarch64)
+    needs: verify
+    strategy:
+      matrix:
+        include:
+          - runner: ubuntu-latest
+            target: x86_64-unknown-linux-gnu
+            platform: linux-x86_64
+          - runner: ubuntu-24.04-arm
+            target: aarch64-unknown-linux-gnu
+            platform: linux-aarch64
+    runs-on: ${{ matrix.runner }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Build Linux binaries
+        run: cargo build --release --locked --bins --target ${{ matrix.target }}
+      - name: Package Linux tarball
+        run: |
+          TAG="${{ github.event.inputs.tag }}"
+          if [ -z "$TAG" ]; then TAG="${{ github.ref_name }}"; fi
+          case "$TAG" in v*) ;; *) TAG="v0.2.6" ;; esac
+          python3 tools/package_release.py --platform ${{ matrix.platform }} --version "$TAG" --bin-dir target/${{ matrix.target }}/release --out-dir dist
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dist-${{ matrix.platform }}
+          path: dist/*
+
+  publish-release:
+    name: Publish GitHub Release
+    needs: [build-windows, build-macos, build-linux]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: artifacts
+          merge-multiple: true
+      - name: Prepare checksums and standalone assets
+        run: |
+          cp install.sh artifacts/install.sh
+          cp install.ps1 artifacts/install.ps1
+          cp downloads/sema-studio.html artifacts/sema-studio-offline.html
+          (cd artifacts && sha256sum *.zip *.tar.gz *.sh *.ps1 *.html > SHA256SUMS.txt)
+      - name: Create or update GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ github.event.inputs.tag || github.ref_name }}
+          name: "Sema ${{ github.event.inputs.tag || github.ref_name }} (Windows, Apple macOS, Linux)"
+          files: artifacts/*

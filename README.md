@@ -2,14 +2,14 @@
 
 # Sema
 
-**Offline Swahili Language Engine, Concord Compiler, and Fact Guardian (`v0.2.5`)**
+**Offline Swahili Language Engine, Concord Compiler, and Fact Guardian (`v0.2.6` · Public Release `2.5.1`)**
 
 *Pure data-driven morphological synthesis, 18-class non-verbal concord, pure-Rust decomposition, deterministic clause composition, and zero-leak clinical fact shielding.*
 
 [![license](https://img.shields.io/badge/code-Apache--2.0-blue.svg)](LICENSE)
 [![data license](https://img.shields.io/badge/data-CC%20BY--SA%204.0-orange.svg)](DATA-LICENSE)
 [![language](https://img.shields.io/badge/rust-2024%20edition-DEA584.svg)](https://rustup.rs)
-[![version](https://img.shields.io/badge/version-v0.2.5-0D9488.svg)](Cargo.toml)
+[![version](https://img.shields.io/badge/version-v0.2.6%20(2.5.1)-0D9488.svg)](Cargo.toml)
 [![tests](https://img.shields.io/badge/tests-96%20passing-059669.svg)](tests/)
 [![roundtrip](https://img.shields.io/badge/round--trip-500%2F500%20exact-059669.svg)](tests/v25_morph.rs)
 [![fact guardian](https://img.shields.io/badge/adversarial%20leaks-0%2F24%20(0%25)-059669.svg)](tests/adversarial.rs)
@@ -26,7 +26,7 @@ Your model barely speaks Swahili. Your users only speak Swahili.
 Sema bridges the gap offline, deterministically, and without cloud calls or neural weights: all Swahili morphology, concord agreements, and phonological rules live in external data tables ([src/synth/sw.toml](src/synth/sw.toml)), leaving the Rust engine completely language-agnostic with only `serde`, `serde_json`, and `toml` as runtime dependencies.
 
 > [!IMPORTANT]
-> **Status:** Research engine, version `0.2.5` (`v0.2.5`). Sema is not validated for clinical use, medical diagnosis, treatment planning, or regulatory compliance. Outputs must be reviewed by a qualified Swahili speaker and clinician before any patient-facing or clinical use. The realization layer is deterministic and does not generate unconstrained prose.
+> **Status:** Research engine, version `0.2.6` (`v0.2.6` / public release `2.5.1` on the `v0.2.5` core). Sema is not validated for clinical use, medical diagnosis, treatment planning, or regulatory compliance. Outputs must be reviewed by a qualified Swahili speaker and clinician before any patient-facing or clinical use. The realization layer is deterministic and does not generate unconstrained prose.
 
 ---
 
@@ -83,7 +83,25 @@ Run locally with `cargo test` and `cargo run --release --example acceptance`:
 
 ## Quickstart
 
-### 1. Build & Verify
+### 1. Prebuilt Install (Windows, Apple macOS & Linux)
+
+**Windows (PowerShell):**
+
+```powershell
+irm https://nama-researchlab.github.io/Sema/downloads/install.ps1 | iex
+```
+
+Or download `sema-v0.2.6-windows-x86_64.zip` from [Web Studio & Downloads](https://nama-researchlab.github.io/Sema/) / [GitHub Releases](https://github.com/Nama-ResearchLab/Sema/releases) and double-click `Launch Sema Studio.bat`.
+
+**Apple macOS (Silicon M1-M4 & Intel) / Linux:**
+
+```bash
+curl -fsSL https://nama-researchlab.github.io/Sema/install.sh | bash
+```
+
+Downloads the optimized universal/arch release pack, strips macOS quarantine (`xattr`), installs the 19,717-word offline lexicon, and creates `~/Applications/Sema Studio.app` on macOS.
+
+### 2. Build & Verify from Source
 
 ```bash
 git clone https://github.com/Nama-ResearchLab/Sema

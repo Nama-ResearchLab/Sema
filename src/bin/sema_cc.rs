@@ -78,7 +78,9 @@ fn data_path(args: &[String]) -> Result<String, String> {
                 .ok_or("missing --data value".to_string());
         }
     }
-    Ok("data/swahili.distilled.jsonl".to_string())
+    Ok(Lexicon::resolve_data_file("data/swahili.distilled.jsonl")
+        .to_string_lossy()
+        .into_owned())
 }
 
 fn load_lex(args: &[String]) -> Result<Lexicon, String> {

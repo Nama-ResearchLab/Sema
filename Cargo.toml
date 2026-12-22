@@ -1,8 +1,8 @@
 [package]
 name = "sema"
-version = "0.2.5"
+version = "0.2.6"
 edition = "2024"
-description = "Sema (v0.2.5) - Offline deterministic Swahili morphology, 18-class concord, decomposition, clause synthesis, and clinical fact shielding. No cloud, no model."
+description = "Sema (v0.2.6 / 2.5.1) - Offline deterministic Swahili morphology, 18-class concord, decomposition, clause synthesis, and clinical fact shielding. No cloud, no model."
 license = "Apache-2.0"
 repository = "https://github.com/Nama-ResearchLab/Sema"
 keywords = ["swahili", "nlp", "lexicon", "morphology", "low-resource"]
@@ -31,7 +31,9 @@ path = "src/bin/sema-distill.rs"
 
 [profile.release]
 opt-level = 3
-lto = "thin"
+lto = "fat"
+codegen-units = 1
+strip = "symbols"
 
 
 

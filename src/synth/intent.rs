@@ -7,15 +7,19 @@ use serde::{Deserialize, Serialize};
 #[derive(Debug, Clone, PartialEq, Eq, Deserialize, Serialize)]
 pub struct Intent {
     /// Canonical subject tag, e.g. "1SG", "3PL", or a noun-class tag.
+    #[serde(default)]
     pub subject: Option<String>,
     /// Canonical tense tag, e.g. "PRES", "PAST", "FUT", "PERF", "SUBJ", "COND".
+    #[serde(default)]
     pub tense: Option<String>,
     /// Polarity.
+    #[serde(default)]
     pub negation: bool,
     /// Optional relative concord or marker in Slot 2b, e.g. "C1", "C7", "ye", "cho", "po".
     #[serde(default)]
     pub relative: Option<String>,
     /// Object infix surface, e.g. "ki", "m", "ku", "wa".
+    #[serde(default)]
     pub object: Option<String>,
     /// Verb root / stem, e.g. "soma", "la", "jibu".
     pub root: String,
